@@ -1,0 +1,598 @@
+experiment,test,original_verdict,central_verdict,stage,reason,required_fields_missing,cost_status,sided,disc_t,disc_p_adj,conf_t,supplementary_central_verdict,sensitivity_ctrl10_central_verdict,sensitivity_ctrl10_original_verdict,agree,rules_version
+E000,up|day_week|a_P(wick),NO EFFECT,FAIL,discovery,"t -1.77, BH p 0.127",,not required,two,-1.7654492240603576,0.1267990310458674,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000,up|day_week|b_P(accepted),NO EFFECT,FAIL,discovery,"t 1.54, BH p 0.17",,not required,two,1.5425187997484675,0.17023510120696686,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000,up|day_week|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t -1.47, BH p 0.978",,no CostConfig,one,-1.4741539459923216,0.9781549304906653,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000,up|session|a_P(wick),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,7.8423932678811505,1.1366727674081138e-14,7.529740023797715,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,up|session|b_P(accepted),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-10.952788367007935,2.319590202415524e-27,-9.58731827297345,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,up|session|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t -0.99, BH p 0.978",,no CostConfig,one,-0.9866272045658014,0.9781549304906653,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000,up|swing|a_P(wick),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,59.59057255194848,0.0,39.59371505565903,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,up|swing|b_P(accepted),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-73.34256194104168,0.0,-46.881683550723544,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,up|swing|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t 2.37, BH p 0.016",,no CostConfig,one,2.369987813390462,0.016009804422828903,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000,down|day_week|a_P(wick),NO EFFECT,FAIL,discovery,"t -1.67, BH p 0.142",,not required,two,-1.6709811651265405,0.1420880972205597,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000,down|day_week|b_P(accepted),SIGN FLIPPED,INVALID,confirmation,missing n,conf.n,not required,two,3.0768995886550248,0.0041833149343696,-1.5231740495989516,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,down|day_week|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t -1.23, BH p 0.978",,no CostConfig,one,-1.229610646900661,0.9781549304906653,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000,down|session|a_P(wick),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,7.465486222747959,1.8673329387924405e-13,5.520799919974075,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,down|session|b_P(accepted),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-9.430163703853529,1.2283482936751866e-20,-7.337948550347974,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,down|session|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t -2.02, BH p 0.978",,no CostConfig,one,-2.01705150172093,0.9781549304906653,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000,down|swing|a_P(wick),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,60.17431439794608,0.0,38.72679942685051,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,down|swing|b_P(accepted),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-70.32069306502402,0.0,-46.62647379919195,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000,down|swing|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t 0.19, BH p 0.544",,no CostConfig,one,0.1942795434188395,0.5438295015738931,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000b,up|day_week|a_P(wick),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-4.140310675135095,7.803804702787435e-05,-0.2824133806530261,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,up|day_week|b_P(accepted),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,3.059272251723481,0.0033281312424607496,0.6950121426534482,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,up|day_week|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t 0.01, BH p 0.597",,no CostConfig,one,0.0068166614745554,0.5967366799046729,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000b,up|session|a_P(wick),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-4.602161575619485,1.2543858717826583e-05,-0.4037328443273038,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,up|session|b_P(accepted),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,3.76643766748488,0.00029806812393426,0.5623006870680473,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,up|session|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t 0.62, BH p 0.345",,no CostConfig,one,0.6186329021254544,0.34467314245351804,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000b,up|swing|a_P(wick),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-7.256577621579086,3.5730625256189488e-12,-1.0748031518913963,FAIL (conf n recomputed = 16661),n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,up|swing|b_P(accepted),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,5.054430394419075,1.9248308794983667e-06,1.074316866799092,FAIL (conf n recomputed = 16661),n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,up|swing|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t 2.98, BH p 0.00235",,no CostConfig,one,2.981313894679768,0.0023482999420954363,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000b,down|day_week|a_P(wick),NO EFFECT,FAIL,discovery,"t -2.96, BH p 0.00429",,not required,two,-2.9579337534122083,0.004288273970538877,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000b,down|day_week|b_P(accepted),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,5.013432518411996,1.9248308794983667e-06,1.6840531490217827,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,down|day_week|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t -1.21, BH p 0.886",,no CostConfig,one,-1.2050612658701545,0.8859101742770177,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000b,down|session|a_P(wick),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-3.783367883659617,0.00029806812393426,-0.9309965488424804,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,down|session|b_P(accepted),NOT CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,4.493006854955961,1.8057734560315782e-05,0.904406350133641,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,down|session|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t -0.11, BH p 0.612",,no CostConfig,one,-0.1101837653375115,0.611851704042429,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E000b,down|swing|a_P(wick),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,-8.472645119972006,4.3178857657014305e-16,-3.440190818489926,INCONCLUSIVE (conf n recomputed = 16257),n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,down|swing|b_P(accepted),CONFIRMED,INVALID,confirmation,missing n,conf.n,not required,two,7.052799529071889,1.0521204167969534e-11,3.484830198104496,INCONCLUSIVE (conf n recomputed = 16257),n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E000b,down|swing|c_reversal_fwd10,NO EFFECT,FAIL,discovery,"t -1.20, BH p 0.886",,no CostConfig,one,-1.1999755661714238,0.8859101742770177,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E001,bull lower-wick L1 swept level,NO EFFECT,FAIL,discovery,"t -0.27, BH p 0.692",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),one,-0.2671020572389357,0.6917768093295305,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E001,bull lower-wick L2 VWAP band,NO EFFECT,FAIL,discovery,"t -1.06, BH p 0.857",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),one,-1.0649983228221669,0.8565616556372668,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E001,bull lower-wick L3 near swing,NO EFFECT,FAIL,discovery,"t 0.63, BH p 0.527",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),one,0.632424377560664,0.5271096088073878,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E001,bull lower-wick L4 none,NO EFFECT,FAIL,discovery,"t -0.03, BH p 0.682",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),one,-0.0287934269600502,0.6819804378439334,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E001,bear upper-wick L1 swept level,NO EFFECT,FAIL,discovery,"t 1.08, BH p 0.455",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),one,1.082125056781127,0.4549270202586832,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E001,bear upper-wick L2 VWAP band,NO EFFECT,FAIL,discovery,"t 0.95, BH p 0.455",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),one,0.9518062235106532,0.4549270202586832,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E001,bear upper-wick L3 near swing,NO EFFECT,FAIL,discovery,"t 0.20, BH p 0.674",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),one,0.1982747849989099,0.674264062959842,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E001,bear upper-wick L4 none,NO EFFECT,FAIL,discovery,"t 1.25, BH p 0.455",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),one,1.2478037356832663,0.4549270202586832,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E002,bull interaction,NO EFFECT,FAIL,discovery,"t 0.53, BH p 0.596",,no CostConfig,one,0.5298712140890061,0.5962012256735598,-1.2583791196121088,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E002,bear interaction,NO EFFECT,FAIL,discovery,"t -0.26, BH p 0.604",,no CostConfig,one,-0.2628631632210959,0.6036719752101488,1.271577903337694,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E003,"rr_pct top - bottom decile, fwd_10","OBSERVED, NOT VALIDATED",INVALID,confirmation,missing n,"conf.n, cost.config, cost.net_disc, cost.net_conf, cost.net2_conf",no CostConfig,two,-3.9109182295960374,0.00018389179863879167,-0.4301259597228908,,INVALID,"OBSERVED, NOT VALIDATED",NO,prereg-2026-12-02-v1
+E003,"rr_pct top - bottom decile, frange_10",PASSES DISC+CONF (adversarial pending),INVALID,confirmation,missing n,conf.n,not required,two,10.519538238916011,2.808674326131591e-25,8.344756149113351,PASS (conf n recomputed = 57410),INVALID,PASSES DISC+CONF (adversarial pending),NO,prereg-2026-12-02-v1
+E003,"p_eff top - bottom decile, fwd_10",NO EFFECT,FAIL,discovery,"t -2.47, BH p 0.0135",,no CostConfig,two,-2.4690579819309457,0.0135469266140103,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E003,"p_eff top - bottom decile, frange_10","OBSERVED, NOT VALIDATED",INVALID,confirmation,missing n,conf.n,not required,two,3.2915589586391145,0.0013284497283269333,0.8381943997464075,,FAIL,NO EFFECT,NO,prereg-2026-12-02-v1
+E004,P(break with mother) compression - no-compression,PASSES DISC+CONF (adversarial pending),INVALID,confirmation,missing n,conf.n,not required,two,-35.08838813503255,2.027034841929932e-269,-17.33858188817441,,INVALID,PASSES DISC+CONF (adversarial pending),NO,prereg-2026-12-02-v1
+E004,fwd_10 (mother dir) after compression vs control,NO EFFECT,FAIL,discovery,"t -0.42, BH p 0.674",,no CostConfig,two,-0.4209109948582137,0.6738200762559866,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E005,"slope(real) - slope(placebo), logit acc ~ n","OBSERVED, NOT VALIDATED",INVALID,confirmation,missing n,conf.n,not required,two,-5.722299965850121,1.050915448316779e-08,-0.7969763869729897,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E006,up: ACC - PEND (break dir),NO EFFECT,FAIL,discovery,"t -0.02, BH p 0.608",,no CostConfig,one,-0.0173609469191858,0.6083108014198546,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E006,up: FAIL vs control (reversal dir),NO EFFECT,FAIL,discovery,"t 0.91, BH p 0.272",,no CostConfig,one,0.9095630035114862,0.2722897628270319,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E006,up: simple break vs control (break dir),NO EFFECT,FAIL,discovery,"t 0.95, BH p 0.272",,no CostConfig,one,0.950273126085428,0.2722897628270319,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E006,down: ACC - PEND (break dir),NO EFFECT,FAIL,discovery,"t 1.62, BH p 0.272",,no CostConfig,one,1.6244002680650762,0.2722897628270319,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E006,down: FAIL vs control (reversal dir),NO EFFECT,FAIL,discovery,"t -0.80, BH p 0.788",,no CostConfig,one,-0.8010615861820237,0.7884520033563763,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E006,down: simple break vs control (break dir),NO EFFECT,FAIL,discovery,"t 1.31, BH p 0.272",,no CostConfig,one,1.3111012375611095,0.2722897628270319,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E007,"slope(real) - slope(placebo), logit fail ~ retest n",NO EFFECT,FAIL,discovery,"t -0.42, BH p 0.676",,not required,two,-0.4173302165657634,0.6764368897209119,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t -0.39, BH p 0.971",,no CostConfig,two,-0.3908853310272562,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sl > -Sm,NO EFFECT,FAIL,discovery,"t 1.20, BH p 0.971",,no CostConfig,two,1.1976665533475606,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sl > -Ml,NO EFFECT,FAIL,discovery,"t 0.67, BH p 0.971",,no CostConfig,two,0.6719888884745929,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sl > +Sm,NO EFFECT,FAIL,discovery,"t -0.41, BH p 0.971",,no CostConfig,two,-0.4072123799595591,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t 0.29, BH p 0.971",,no CostConfig,two,0.2918725267486559,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sl > +Mm,NO EFFECT,FAIL,discovery,"t -0.92, BH p 0.971",,no CostConfig,two,-0.924700338914124,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sl > +Mh,NO EFFECT,FAIL,discovery,"t -0.79, BH p 0.971",,no CostConfig,two,-0.7899995387314861,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sl > +Lh,NO EFFECT,FAIL,discovery,"t 0.44, BH p 0.971",,no CostConfig,two,0.4408259607712006,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sm > -Sl,NO EFFECT,FAIL,discovery,"t 1.73, BH p 0.965",,no CostConfig,two,1.729338051676259,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sm > -Sm,NO EFFECT,FAIL,discovery,"t -0.03, BH p 0.997",,no CostConfig,two,-0.0288338882044628,0.9970463821757233,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sm > -Ml,NO EFFECT,FAIL,discovery,"t -0.25, BH p 0.971",,no CostConfig,two,-0.247928846351343,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sm > +Sm,NO EFFECT,FAIL,discovery,"t 0.00, BH p 1",,no CostConfig,two,0.001603709536463,0.9999633452658536,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sm > +Sh,NO EFFECT,FAIL,discovery,"t 0.13, BH p 0.986",,no CostConfig,two,0.1292009277914264,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Sm > +Mh,NO EFFECT,FAIL,discovery,"t -0.20, BH p 0.977",,no CostConfig,two,-0.1950501811140979,0.9770221712572884,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ml > -Sl,NO EFFECT,FAIL,discovery,"t 1.38, BH p 0.965",,no CostConfig,two,1.376762351150738,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ml > -Sm,NO EFFECT,FAIL,discovery,"t -0.74, BH p 0.971",,no CostConfig,two,-0.7417827839989204,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ml > -Ml,NO EFFECT,FAIL,discovery,"t -1.34, BH p 0.965",,no CostConfig,two,-1.339992672474028,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ml > +Sm,NO EFFECT,FAIL,discovery,"t -0.64, BH p 0.971",,no CostConfig,two,-0.6371463071960496,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ml > +Sh,NO EFFECT,FAIL,discovery,"t -0.87, BH p 0.971",,no CostConfig,two,-0.8719753135791501,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t 0.43, BH p 0.971",,no CostConfig,two,0.4273548110762847,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t -0.31, BH p 0.971",,no CostConfig,two,-0.3093424718556725,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Mm > +Sh,NO EFFECT,FAIL,discovery,"t 1.48, BH p 0.965",,no CostConfig,two,1.478973826119583,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Mm > +Mh,NO EFFECT,FAIL,discovery,"t 0.93, BH p 0.971",,no CostConfig,two,0.9278082380382494,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ll > +Sh,NO EFFECT,FAIL,discovery,"t -0.39, BH p 0.971",,no CostConfig,two,-0.3852953433233131,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t 1.34, BH p 0.965",,no CostConfig,two,1.344733369681569,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -1.19, BH p 0.971",,no CostConfig,two,-1.1937023766188242,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sm > -Sl,NO EFFECT,FAIL,discovery,"t -2.28, BH p 0.965",,no CostConfig,two,-2.2799412269663604,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sm > -Sm,NO EFFECT,FAIL,discovery,"t 0.83, BH p 0.971",,no CostConfig,two,0.8344135234275931,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sm > -Ml,NO EFFECT,FAIL,discovery,"t 1.16, BH p 0.971",,no CostConfig,two,1.1587509544638877,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sm > +Sm,NO EFFECT,FAIL,discovery,"t 0.26, BH p 0.971",,no CostConfig,two,0.2560733374375233,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sm > +Sh,NO EFFECT,FAIL,discovery,"t 0.29, BH p 0.971",,no CostConfig,two,0.2854960378023896,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sm > +Mh,NO EFFECT,FAIL,discovery,"t 2.77, BH p 0.965",,no CostConfig,two,2.765088233432532,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t 0.50, BH p 0.971",,no CostConfig,two,0.5038438396657374,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > -Sm,NO EFFECT,FAIL,discovery,"t -0.49, BH p 0.971",,no CostConfig,two,-0.4875433725466691,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > -Ml,NO EFFECT,FAIL,discovery,"t -0.44, BH p 0.971",,no CostConfig,two,-0.4357088639801716,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > -Mm,NO EFFECT,FAIL,discovery,"t 0.70, BH p 0.971",,no CostConfig,two,0.7020573133196716,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > -Ll,NO EFFECT,FAIL,discovery,"t 0.89, BH p 0.971",,no CostConfig,two,0.892518905825508,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > +Sm,NO EFFECT,FAIL,discovery,"t -0.79, BH p 0.971",,no CostConfig,two,-0.7877567778631066,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > +Sh,NO EFFECT,FAIL,discovery,"t 0.17, BH p 0.986",,no CostConfig,two,0.1691514257596711,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > +Mm,NO EFFECT,FAIL,discovery,"t -0.92, BH p 0.971",,no CostConfig,two,-0.9222208325331775,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > +Mh,NO EFFECT,FAIL,discovery,"t 0.29, BH p 0.971",,no CostConfig,two,0.2892059309183529,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Sh > +Lh,NO EFFECT,FAIL,discovery,"t -0.14, BH p 0.986",,no CostConfig,two,-0.1373984133963706,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mm > -Ml,NO EFFECT,FAIL,discovery,"t -0.37, BH p 0.971",,no CostConfig,two,-0.3727393217482596,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mm > +Mh,NO EFFECT,FAIL,discovery,"t -1.05, BH p 0.971",,no CostConfig,two,-1.0462205346641469,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mh > -Sl,NO EFFECT,FAIL,discovery,"t -1.87, BH p 0.965",,no CostConfig,two,-1.8704125368679856,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mh > -Sm,NO EFFECT,FAIL,discovery,"t 0.54, BH p 0.971",,no CostConfig,two,0.5391134787563754,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t 0.43, BH p 0.971",,no CostConfig,two,0.4264679030195482,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t -1.65, BH p 0.965",,no CostConfig,two,-1.6532989631830215,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mh > +Sm,NO EFFECT,FAIL,discovery,"t -0.76, BH p 0.971",,no CostConfig,two,-0.7592193736588286,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mh > +Sh,NO EFFECT,FAIL,discovery,"t -0.40, BH p 0.971",,no CostConfig,two,-0.4049136786263052,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t -0.13, BH p 0.986",,no CostConfig,two,-0.1286283578770235,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Mh > +Lh,NO EFFECT,FAIL,discovery,"t 0.73, BH p 0.971",,no CostConfig,two,0.729387490261822,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Lh > -Sl,NO EFFECT,FAIL,discovery,"t -0.37, BH p 0.971",,no CostConfig,two,-0.3676017365181457,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t -1.23, BH p 0.971",,no CostConfig,two,-1.2290115955136691,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t 1.51, BH p 0.965",,no CostConfig,two,1.5120728622498707,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Lh > +Sh,NO EFFECT,FAIL,discovery,"t -1.09, BH p 0.971",,no CostConfig,two,-1.0859147944494998,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Lh > +Mh,NO EFFECT,FAIL,discovery,"t -0.39, BH p 0.971",,no CostConfig,two,-0.3886721214646572,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sl > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 0.28, BH p 0.971",,no CostConfig,two,0.2836105260098637,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t 0.59, BH p 0.971",,no CostConfig,two,0.5894016032373508,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Sl > -Sm,NO EFFECT,FAIL,discovery,"t 0.56, BH p 0.971",,no CostConfig,two,0.5553894579498925,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Sl > -Ml,NO EFFECT,FAIL,discovery,"t 0.64, BH p 0.971",,no CostConfig,two,0.6418478421003077,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Sl > +Sm,NO EFFECT,FAIL,discovery,"t -0.24, BH p 0.973",,no CostConfig,two,-0.2366094231321655,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t 1.94, BH p 0.965",,no CostConfig,two,1.9444721738016495,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Sl > +Mh,NO EFFECT,FAIL,discovery,"t -0.84, BH p 0.971",,no CostConfig,two,-0.8389547937386852,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Sm > -Sl,NO EFFECT,FAIL,discovery,"t -1.07, BH p 0.971",,no CostConfig,two,-1.0697078336064918,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Sm > +Sh,NO EFFECT,FAIL,discovery,"t -1.07, BH p 0.971",,no CostConfig,two,-1.0656596906131148,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Ml > +Sh,NO EFFECT,FAIL,discovery,"t -0.75, BH p 0.971",,no CostConfig,two,-0.7453986045538993,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t 2.44, BH p 0.965",,no CostConfig,two,2.4360865689029447,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t 0.38, BH p 0.971",,no CostConfig,two,0.384068946708679,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.99, BH p 0.971",,no CostConfig,two,-0.9936114468606266,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Sm > -Sl,NO EFFECT,FAIL,discovery,"t -1.53, BH p 0.965",,no CostConfig,two,-1.531595968026562,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Sm > +Sh,NO EFFECT,FAIL,discovery,"t -1.17, BH p 0.971",,no CostConfig,two,-1.172374284299122,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t 0.18, BH p 0.986",,no CostConfig,two,0.1788842420430644,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Sh > -Sm,NO EFFECT,FAIL,discovery,"t -0.11, BH p 0.986",,no CostConfig,two,-0.1137355344080443,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Sh > -Ml,NO EFFECT,FAIL,discovery,"t -1.09, BH p 0.971",,no CostConfig,two,-1.085206482813129,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Sh > +Sm,NO EFFECT,FAIL,discovery,"t 1.25, BH p 0.971",,no CostConfig,two,1.2538303785075606,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Sh > +Sh,NO EFFECT,FAIL,discovery,"t -2.07, BH p 0.965",,no CostConfig,two,-2.0684567614773197,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Sh > +Mh,NO EFFECT,FAIL,discovery,"t 1.70, BH p 0.965",,no CostConfig,two,1.7015074826410117,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Mh > -Sl,NO EFFECT,FAIL,discovery,"t -0.18, BH p 0.985",,no CostConfig,two,-0.1832889317977034,0.9849956426607273,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t 1.20, BH p 0.971",,no CostConfig,two,1.1954959095776143,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t -0.57, BH p 0.971",,no CostConfig,two,-0.569407362083691,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Mh > +Sh,NO EFFECT,FAIL,discovery,"t -1.30, BH p 0.965",,no CostConfig,two,-1.2972921851161567,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t -0.44, BH p 0.971",,no CostConfig,two,-0.4364620184743096,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Sm > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t 0.48, BH p 0.971",,no CostConfig,two,0.4818608250439147,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t -0.33, BH p 0.971",,no CostConfig,two,-0.3321051195453111,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sl > -Sm,NO EFFECT,FAIL,discovery,"t -0.10, BH p 0.986",,no CostConfig,two,-0.0982216678537492,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sl > -Ml,NO EFFECT,FAIL,discovery,"t -0.05, BH p 0.993",,no CostConfig,two,-0.0499331471520796,0.9929457327035174,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sl > +Sm,NO EFFECT,FAIL,discovery,"t 0.66, BH p 0.971",,no CostConfig,two,0.6604366684518014,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t -1.76, BH p 0.965",,no CostConfig,two,-1.758456087967939,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sl > +Mh,NO EFFECT,FAIL,discovery,"t -0.11, BH p 0.986",,no CostConfig,two,-0.1141434094779905,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sl > +Lh,NO EFFECT,FAIL,discovery,"t 2.14, BH p 0.965",,no CostConfig,two,2.135510300110742,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sm > -Sl,NO EFFECT,FAIL,discovery,"t 1.63, BH p 0.965",,no CostConfig,two,1.6295790510226515,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sm > -Ml,NO EFFECT,FAIL,discovery,"t -1.04, BH p 0.971",,no CostConfig,two,-1.0378472698362702,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sm > +Sh,NO EFFECT,FAIL,discovery,"t -0.22, BH p 0.973",,no CostConfig,two,-0.2187453810187274,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Sm > +Mh,NO EFFECT,FAIL,discovery,"t -2.16, BH p 0.965",,no CostConfig,two,-2.1610063048198875,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ml > -Sl,NO EFFECT,FAIL,discovery,"t 0.16, BH p 0.986",,no CostConfig,two,0.1613344551508721,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ml > -Ml,NO EFFECT,FAIL,discovery,"t -1.21, BH p 0.971",,no CostConfig,two,-1.207979674310408,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ml > -Ll,NO EFFECT,FAIL,discovery,"t 0.32, BH p 0.971",,no CostConfig,two,0.3188123711620244,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ml > +Sh,NO EFFECT,FAIL,discovery,"t 1.86, BH p 0.965",,no CostConfig,two,1.8589707040942365,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ml > +Mm,NO EFFECT,FAIL,discovery,"t 0.96, BH p 0.971",,no CostConfig,two,0.9641508095239086,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t 0.80, BH p 0.971",,no CostConfig,two,0.8006231779219356,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t 0.10, BH p 0.986",,no CostConfig,two,0.0981251931340174,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Mm > -Ml,NO EFFECT,FAIL,discovery,"t 1.12, BH p 0.971",,no CostConfig,two,1.1213976259773093,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Mm > +Mh,NO EFFECT,FAIL,discovery,"t 0.51, BH p 0.971",,no CostConfig,two,0.5138528655841542,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Mm > +Lh,NO EFFECT,FAIL,discovery,"t 0.21, BH p 0.975",,no CostConfig,two,0.2095934695020443,0.9745875251089972,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ll > -Sl,NO EFFECT,FAIL,discovery,"t -0.80, BH p 0.971",,no CostConfig,two,-0.8024686177776635,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ll > -Ml,NO EFFECT,FAIL,discovery,"t 1.05, BH p 0.971",,no CostConfig,two,1.0464486108320346,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t -0.72, BH p 0.971",,no CostConfig,two,-0.7204913199147877,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ll > +Sh,NO EFFECT,FAIL,discovery,"t 1.64, BH p 0.965",,no CostConfig,two,1.636008688459022,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t 0.07, BH p 0.991",,no CostConfig,two,0.0697040089615631,0.9913870846310967,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ll > +Lm,NO EFFECT,FAIL,discovery,"t -1.09, BH p 0.971",,no CostConfig,two,-1.0916138048156323,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.44, BH p 0.971",,no CostConfig,two,-0.4362760589247318,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Lm > -Ll,NO EFFECT,FAIL,discovery,"t 0.06, BH p 0.992",,no CostConfig,two,0.0603101094578648,0.9921251679070241,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > -Lm > +Lh,NO EFFECT,FAIL,discovery,"t 0.17, BH p 0.986",,no CostConfig,two,0.1747909642940943,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sm > -Sl,NO EFFECT,FAIL,discovery,"t 0.89, BH p 0.971",,no CostConfig,two,0.8906179793704984,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sm > -Ml,NO EFFECT,FAIL,discovery,"t -0.39, BH p 0.971",,no CostConfig,two,-0.3857514546143619,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sm > +Sh,NO EFFECT,FAIL,discovery,"t 1.77, BH p 0.965",,no CostConfig,two,1.767952388130056,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sm > +Mh,NO EFFECT,FAIL,discovery,"t -1.29, BH p 0.965",,no CostConfig,two,-1.2914692772985994,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t 0.71, BH p 0.971",,no CostConfig,two,0.7082641529000493,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sh > -Sm,NO EFFECT,FAIL,discovery,"t 0.25, BH p 0.971",,no CostConfig,two,0.2481548354855892,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sh > -Ml,NO EFFECT,FAIL,discovery,"t 0.54, BH p 0.971",,no CostConfig,two,0.542553185935394,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sh > -Ll,NO EFFECT,FAIL,discovery,"t -0.48, BH p 0.971",,no CostConfig,two,-0.4759412216736101,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sh > +Sm,NO EFFECT,FAIL,discovery,"t 0.33, BH p 0.971",,no CostConfig,two,0.3349549354336841,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sh > +Sh,NO EFFECT,FAIL,discovery,"t 1.22, BH p 0.971",,no CostConfig,two,1.222945126171986,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sh > +Mh,NO EFFECT,FAIL,discovery,"t -1.31, BH p 0.965",,no CostConfig,two,-1.313660961334415,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Sh > +Lh,NO EFFECT,FAIL,discovery,"t 0.46, BH p 0.971",,no CostConfig,two,0.4621154476596777,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mm > -Ml,NO EFFECT,FAIL,discovery,"t -0.94, BH p 0.971",,no CostConfig,two,-0.9395433183564404,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mm > -Ll,NO EFFECT,FAIL,discovery,"t 0.98, BH p 0.971",,no CostConfig,two,0.9788329845902832,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mm > +Mh,NO EFFECT,FAIL,discovery,"t -1.47, BH p 0.965",,no CostConfig,two,-1.4650738473194542,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mm > +Lh,NO EFFECT,FAIL,discovery,"t 2.16, BH p 0.965",,no CostConfig,two,2.1567473731711924,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > -Sl,NO EFFECT,FAIL,discovery,"t 1.30, BH p 0.965",,no CostConfig,two,1.298537646214438,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > -Sm,NO EFFECT,FAIL,discovery,"t 0.31, BH p 0.971",,no CostConfig,two,0.3133569790929031,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t -0.32, BH p 0.971",,no CostConfig,two,-0.3156097352717634,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > -Mm,NO EFFECT,FAIL,discovery,"t 1.05, BH p 0.971",,no CostConfig,two,1.0468266714821228,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t 1.40, BH p 0.965",,no CostConfig,two,1.4035526158091398,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > +Sm,NO EFFECT,FAIL,discovery,"t 0.09, BH p 0.989",,no CostConfig,two,0.0879463671654832,0.9885276631571159,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > +Sh,NO EFFECT,FAIL,discovery,"t -0.07, BH p 0.991",,no CostConfig,two,-0.0729989251816886,0.9913870846310967,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > +Mm,NO EFFECT,FAIL,discovery,"t -0.82, BH p 0.971",,no CostConfig,two,-0.8248940902157508,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t -0.75, BH p 0.971",,no CostConfig,two,-0.7491863490686097,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Mh > +Lh,NO EFFECT,FAIL,discovery,"t -0.41, BH p 0.971",,no CostConfig,two,-0.4059527300505631,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lm > -Ll,NO EFFECT,FAIL,discovery,"t 0.87, BH p 0.971",,no CostConfig,two,0.865700906706923,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lm > +Mh,NO EFFECT,FAIL,discovery,"t -1.80, BH p 0.965",,no CostConfig,two,-1.7974007087143196,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lm > +Lh,NO EFFECT,FAIL,discovery,"t 0.69, BH p 0.971",,no CostConfig,two,0.6864099989757967,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > -Sl,NO EFFECT,FAIL,discovery,"t -1.89, BH p 0.965",,no CostConfig,two,-1.8894562471681404,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > -Sm,NO EFFECT,FAIL,discovery,"t -0.99, BH p 0.971",,no CostConfig,two,-0.986494853418587,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t 0.02, BH p 0.999",,no CostConfig,two,0.0151927056044826,0.9985554414890272,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > -Mm,NO EFFECT,FAIL,discovery,"t -0.92, BH p 0.971",,no CostConfig,two,-0.9176744646180908,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t 0.08, BH p 0.991",,no CostConfig,two,0.075579186954887,0.9913870846310967,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > -Lm,NO EFFECT,FAIL,discovery,"t -0.36, BH p 0.971",,no CostConfig,two,-0.35543788604651,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > +Sh,NO EFFECT,FAIL,discovery,"t -1.06, BH p 0.971",,no CostConfig,two,-1.0641930091120648,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > +Mm,NO EFFECT,FAIL,discovery,"t -1.39, BH p 0.965",,no CostConfig,two,-1.393507341599698,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > +Mh,NO EFFECT,FAIL,discovery,"t 1.77, BH p 0.965",,no CostConfig,two,1.7728074074686653,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > +Lm,NO EFFECT,FAIL,discovery,"t -1.52, BH p 0.965",,no CostConfig,two,-1.515789607872772,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ml > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 0.39, BH p 0.971",,no CostConfig,two,0.387488739931599,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t -0.41, BH p 0.971",,no CostConfig,two,-0.4100267829332363,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t 0.03, BH p 0.997",,no CostConfig,two,0.0284015246231195,0.9970463821757233,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t -0.04, BH p 0.994",,no CostConfig,two,-0.0390525975245249,0.994396181799773,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t -1.05, BH p 0.971",,no CostConfig,two,-1.046267918509978,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t 0.13, BH p 0.986",,no CostConfig,two,0.1288535551819746,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t 0.87, BH p 0.971",,no CostConfig,two,0.866128494311153,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t 1.60, BH p 0.965",,no CostConfig,two,1.600317011210444,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t -0.26, BH p 0.971",,no CostConfig,two,-0.2580671277420656,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t 2.06, BH p 0.965",,no CostConfig,two,2.057083394834499,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t 0.11, BH p 0.986",,no CostConfig,two,0.1109099389532709,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > +Mh > +Lh,NO EFFECT,FAIL,discovery,"t -0.78, BH p 0.971",,no CostConfig,two,-0.7779808444390482,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t -1.31, BH p 0.965",,no CostConfig,two,-1.305511026095465,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t -0.44, BH p 0.971",,no CostConfig,two,-0.4444354910574152,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > +Lh > +Mh,NO EFFECT,FAIL,discovery,"t 0.31, BH p 0.971",,no CostConfig,two,0.3052426324447198,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Mm > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 0.47, BH p 0.971",,no CostConfig,two,0.4733125400355091,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t -0.23, BH p 0.973",,no CostConfig,two,-0.2299766632170948,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Sl > -Ml,NO EFFECT,FAIL,discovery,"t 0.79, BH p 0.971",,no CostConfig,two,0.7878582447748922,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Sl > -Ll,NO EFFECT,FAIL,discovery,"t -0.77, BH p 0.971",,no CostConfig,two,-0.7714199596688357,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t 0.63, BH p 0.971",,no CostConfig,two,0.6283281308116477,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Sl > +Mh,NO EFFECT,FAIL,discovery,"t 2.19, BH p 0.965",,no CostConfig,two,2.187598172857484,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Sl > +Lh,NO EFFECT,FAIL,discovery,"t 0.52, BH p 0.971",,no CostConfig,two,0.5219837009671755,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > -Sl,NO EFFECT,FAIL,discovery,"t 0.07, BH p 0.991",,no CostConfig,two,0.0699258369397121,0.9913870846310967,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > -Ml,NO EFFECT,FAIL,discovery,"t 1.50, BH p 0.965",,no CostConfig,two,1.4950980901371538,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > -Mm,NO EFFECT,FAIL,discovery,"t -0.63, BH p 0.971",,no CostConfig,two,-0.6284093662208042,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > -Ll,NO EFFECT,FAIL,discovery,"t -0.90, BH p 0.971",,no CostConfig,two,-0.9026786103913044,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > +Sh,NO EFFECT,FAIL,discovery,"t 0.85, BH p 0.971",,no CostConfig,two,0.8501581205497925,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > +Mm,NO EFFECT,FAIL,discovery,"t 2.03, BH p 0.965",,no CostConfig,two,2.0306275665481937,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t 2.14, BH p 0.965",,no CostConfig,two,2.137201716137753,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > +Lm,NO EFFECT,FAIL,discovery,"t 0.75, BH p 0.971",,no CostConfig,two,0.7454964270042382,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t 0.97, BH p 0.971",,no CostConfig,two,0.9707571706140452,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Mm > -Ml,NO EFFECT,FAIL,discovery,"t 0.44, BH p 0.971",,no CostConfig,two,0.4402602222831587,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Mm > -Ll,NO EFFECT,FAIL,discovery,"t -0.58, BH p 0.971",,no CostConfig,two,-0.5821315370958156,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Mm > +Lh,NO EFFECT,FAIL,discovery,"t 0.91, BH p 0.971",,no CostConfig,two,0.9102117335596732,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > -Sl,NO EFFECT,FAIL,discovery,"t 2.14, BH p 0.965",,no CostConfig,two,2.1416576574970128,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > -Ml,NO EFFECT,FAIL,discovery,"t 1.23, BH p 0.971",,no CostConfig,two,1.2272600538905791,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > -Mm,NO EFFECT,FAIL,discovery,"t -1.11, BH p 0.971",,no CostConfig,two,-1.1080620205459402,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t 2.42, BH p 0.965",,no CostConfig,two,2.415921348373297,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > -Lm,NO EFFECT,FAIL,discovery,"t -0.22, BH p 0.973",,no CostConfig,two,-0.2237811854223344,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > +Sh,NO EFFECT,FAIL,discovery,"t -0.41, BH p 0.971",,no CostConfig,two,-0.4055055939510338,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > +Mm,NO EFFECT,FAIL,discovery,"t 1.92, BH p 0.965",,no CostConfig,two,1.9199435384442056,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t 1.16, BH p 0.971",,no CostConfig,two,1.1581206438797955,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > +Lm,NO EFFECT,FAIL,discovery,"t 0.34, BH p 0.971",,no CostConfig,two,0.3401050377497718,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.85, BH p 0.971",,no CostConfig,two,-0.8508105543669398,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Lm > -Ml,NO EFFECT,FAIL,discovery,"t 0.49, BH p 0.971",,no CostConfig,two,0.4874132008977424,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Lm > -Ll,NO EFFECT,FAIL,discovery,"t 0.82, BH p 0.971",,no CostConfig,two,0.821686601235621,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Lm > -Lm,NO EFFECT,FAIL,discovery,"t 0.92, BH p 0.971",,no CostConfig,two,0.9216900358769196,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Lm > +Lh,NO EFFECT,FAIL,discovery,"t 0.57, BH p 0.971",,no CostConfig,two,0.5732855867062526,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t 0.85, BH p 0.971",,no CostConfig,two,0.8510672719635581,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Sh > -Ml,NO EFFECT,FAIL,discovery,"t -0.42, BH p 0.971",,no CostConfig,two,-0.4178203255198278,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Sh > -Ll,NO EFFECT,FAIL,discovery,"t 1.61, BH p 0.965",,no CostConfig,two,1.6124280500936228,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Sh > +Sh,NO EFFECT,FAIL,discovery,"t 0.40, BH p 0.971",,no CostConfig,two,0.401640329036795,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Sh > +Mh,NO EFFECT,FAIL,discovery,"t 1.43, BH p 0.965",,no CostConfig,two,1.4348058439127926,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Sh > +Lh,NO EFFECT,FAIL,discovery,"t -0.57, BH p 0.971",,no CostConfig,two,-0.5694461101394143,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mm > -Ml,NO EFFECT,FAIL,discovery,"t 1.72, BH p 0.965",,no CostConfig,two,1.7214504580606649,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mm > -Ll,NO EFFECT,FAIL,discovery,"t -0.64, BH p 0.971",,no CostConfig,two,-0.636802069781679,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mm > +Mh,NO EFFECT,FAIL,discovery,"t -0.51, BH p 0.971",,no CostConfig,two,-0.5105772260691276,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mm > +Lh,NO EFFECT,FAIL,discovery,"t -0.30, BH p 0.971",,no CostConfig,two,-0.3027612482186885,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mh > -Sl,NO EFFECT,FAIL,discovery,"t -0.56, BH p 0.971",,no CostConfig,two,-0.5558948978278282,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t 0.24, BH p 0.973",,no CostConfig,two,0.2428890673816238,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mh > -Mm,NO EFFECT,FAIL,discovery,"t 0.74, BH p 0.971",,no CostConfig,two,0.7400263810117825,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t 1.36, BH p 0.965",,no CostConfig,two,1.3585613530190213,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mh > +Sh,NO EFFECT,FAIL,discovery,"t 0.61, BH p 0.971",,no CostConfig,two,0.6111391695071027,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mh > +Mm,NO EFFECT,FAIL,discovery,"t 0.11, BH p 0.986",,no CostConfig,two,0.1118699759862594,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t -0.31, BH p 0.971",,no CostConfig,two,-0.308304553255616,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Mh > +Lh,NO EFFECT,FAIL,discovery,"t 1.02, BH p 0.971",,no CostConfig,two,1.016693224926602,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lm > -Ll,NO EFFECT,FAIL,discovery,"t 0.23, BH p 0.973",,no CostConfig,two,0.2340965012750309,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lm > +Mh,NO EFFECT,FAIL,discovery,"t -0.32, BH p 0.971",,no CostConfig,two,-0.3219775477674673,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lm > +Lm,NO EFFECT,FAIL,discovery,"t -0.87, BH p 0.971",,no CostConfig,two,-0.866977884443144,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lm > +Lh,NO EFFECT,FAIL,discovery,"t -0.10, BH p 0.986",,no CostConfig,two,-0.1049981496187321,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > -Sl,NO EFFECT,FAIL,discovery,"t -0.02, BH p 0.999",,no CostConfig,two,-0.0207847623955916,0.9985554414890272,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > -Sm,NO EFFECT,FAIL,discovery,"t -0.25, BH p 0.971",,no CostConfig,two,-0.2482737836276661,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t -0.07, BH p 0.991",,no CostConfig,two,-0.0673236679522052,0.9913870846310967,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > -Mm,NO EFFECT,FAIL,discovery,"t -0.52, BH p 0.971",,no CostConfig,two,-0.5242928867293642,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t 0.57, BH p 0.971",,no CostConfig,two,0.5730487991264375,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > -Lm,NO EFFECT,FAIL,discovery,"t 0.63, BH p 0.971",,no CostConfig,two,0.6251595204685217,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > +Sh,NO EFFECT,FAIL,discovery,"t 0.62, BH p 0.971",,no CostConfig,two,0.6208868025956439,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > +Mm,NO EFFECT,FAIL,discovery,"t -0.78, BH p 0.971",,no CostConfig,two,-0.7848501861104722,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > +Mh,NO EFFECT,FAIL,discovery,"t 0.06, BH p 0.992",,no CostConfig,two,0.0562727000440154,0.9921251679070241,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > +Lm,NO EFFECT,FAIL,discovery,"t -0.45, BH p 0.971",,no CostConfig,two,-0.4480663110394065,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t -1.72, BH p 0.965",,no CostConfig,two,-1.7177533127015163,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t 0.14, BH p 0.986",,no CostConfig,two,0.1356915484454698,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > -Ll > -Ml,NO EFFECT,FAIL,discovery,"t 0.31, BH p 0.971",,no CostConfig,two,0.3126309318281094,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t 0.90, BH p 0.971",,no CostConfig,two,0.9036664310391131,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > -Ll > -Lm,NO EFFECT,FAIL,discovery,"t -0.15, BH p 0.986",,no CostConfig,two,-0.1528259835339883,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t 1.54, BH p 0.965",,no CostConfig,two,1.5412735374461772,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > -Ll > +Lm,NO EFFECT,FAIL,discovery,"t -0.01, BH p 0.999",,no CostConfig,two,-0.0141775974238816,0.9985554414890272,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.53, BH p 0.971",,no CostConfig,two,-0.5287279184654724,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > -Lm > -Ll,NO EFFECT,FAIL,discovery,"t 0.41, BH p 0.971",,no CostConfig,two,0.4098936001460228,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > +Lm > -Ll,NO EFFECT,FAIL,discovery,"t -0.64, BH p 0.971",,no CostConfig,two,-0.6352094865725568,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > +Lm > +Lh,NO EFFECT,FAIL,discovery,"t 0.37, BH p 0.971",,no CostConfig,two,0.3668301837451451,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t -1.94, BH p 0.965",,no CostConfig,two,-1.944769976793702,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > +Lh > -Lm,NO EFFECT,FAIL,discovery,"t -1.42, BH p 0.965",,no CostConfig,two,-1.4233001590909125,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Lm > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 1.42, BH p 0.965",,no CostConfig,two,1.4202991920622217,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t -2.59, BH p 0.965",,no CostConfig,two,-2.5900707806963665,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Sl > -Sm,NO EFFECT,FAIL,discovery,"t 1.48, BH p 0.965",,no CostConfig,two,1.4849821248353925,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Sl > -Ml,NO EFFECT,FAIL,discovery,"t -1.86, BH p 0.965",,no CostConfig,two,-1.857054639771903,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Sl > +Sm,NO EFFECT,FAIL,discovery,"t 1.31, BH p 0.965",,no CostConfig,two,1.3118175563310144,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t -1.95, BH p 0.965",,no CostConfig,two,-1.947261344276716,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Sl > +Mh,NO EFFECT,FAIL,discovery,"t -0.30, BH p 0.971",,no CostConfig,two,-0.3049395066287562,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Sm > -Sl,NO EFFECT,FAIL,discovery,"t 1.06, BH p 0.971",,no CostConfig,two,1.0574526036736442,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Sm > +Sh,NO EFFECT,FAIL,discovery,"t 0.56, BH p 0.971",,no CostConfig,two,0.5612062175054036,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Ml > -Sl,NO EFFECT,FAIL,discovery,"t -0.26, BH p 0.971",,no CostConfig,two,-0.259803465138293,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Ml > -Ml,NO EFFECT,FAIL,discovery,"t 0.78, BH p 0.971",,no CostConfig,two,0.7784162453104353,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Ml > +Sh,NO EFFECT,FAIL,discovery,"t 1.15, BH p 0.971",,no CostConfig,two,1.1507837370187368,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t -0.77, BH p 0.971",,no CostConfig,two,-0.773098891265043,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t -0.30, BH p 0.971",,no CostConfig,two,-0.3043076112949563,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.03, BH p 0.997",,no CostConfig,two,-0.0254861777846043,0.9974076252703302,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Sm > -Sl,NO EFFECT,FAIL,discovery,"t -1.30, BH p 0.965",,no CostConfig,two,-1.2951392925194178,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Sm > +Sh,NO EFFECT,FAIL,discovery,"t -0.98, BH p 0.971",,no CostConfig,two,-0.9766978277142516,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t -0.39, BH p 0.971",,no CostConfig,two,-0.3870887950209652,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Sh > -Sm,NO EFFECT,FAIL,discovery,"t -0.82, BH p 0.971",,no CostConfig,two,-0.8157556831640199,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Sh > -Ml,NO EFFECT,FAIL,discovery,"t 0.37, BH p 0.971",,no CostConfig,two,0.373785780793813,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Sh > +Sh,NO EFFECT,FAIL,discovery,"t -0.46, BH p 0.971",,no CostConfig,two,-0.4573744479137719,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Sh > +Mh,NO EFFECT,FAIL,discovery,"t 0.99, BH p 0.971",,no CostConfig,two,0.986666658430029,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Mh > -Sl,NO EFFECT,FAIL,discovery,"t -0.52, BH p 0.971",,no CostConfig,two,-0.5166727331031027,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t -0.53, BH p 0.971",,no CostConfig,two,-0.5279922279034812,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sm > +Mh > +Sh,NO EFFECT,FAIL,discovery,"t 0.86, BH p 0.971",,no CostConfig,two,0.8570759139263228,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t 2.19, BH p 0.965",,no CostConfig,two,2.1924234682159134,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > -Sm,NO EFFECT,FAIL,discovery,"t -1.09, BH p 0.971",,no CostConfig,two,-1.094796330529111,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > -Ml,NO EFFECT,FAIL,discovery,"t -1.07, BH p 0.971",,no CostConfig,two,-1.0662189992793696,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > -Mm,NO EFFECT,FAIL,discovery,"t 1.03, BH p 0.971",,no CostConfig,two,1.0328994646987706,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > -Ll,NO EFFECT,FAIL,discovery,"t 0.84, BH p 0.971",,no CostConfig,two,0.8404266265893195,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > +Sm,NO EFFECT,FAIL,discovery,"t -0.50, BH p 0.971",,no CostConfig,two,-0.4963497475253765,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t 0.85, BH p 0.971",,no CostConfig,two,0.8486445492437501,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > +Mm,NO EFFECT,FAIL,discovery,"t 0.99, BH p 0.971",,no CostConfig,two,0.9858769876518916,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > +Mh,NO EFFECT,FAIL,discovery,"t -0.25, BH p 0.971",,no CostConfig,two,-0.2545367875308997,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sl > +Lh,NO EFFECT,FAIL,discovery,"t -1.31, BH p 0.965",,no CostConfig,two,-1.3077695470656947,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sm > -Sl,NO EFFECT,FAIL,discovery,"t 0.22, BH p 0.973",,no CostConfig,two,0.2184052560492905,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sm > -Sm,NO EFFECT,FAIL,discovery,"t -0.71, BH p 0.971",,no CostConfig,two,-0.7072938583121166,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sm > -Ml,NO EFFECT,FAIL,discovery,"t 1.37, BH p 0.965",,no CostConfig,two,1.374068183603056,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sm > +Sm,NO EFFECT,FAIL,discovery,"t -1.01, BH p 0.971",,no CostConfig,two,-1.0055089096630891,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sm > +Sh,NO EFFECT,FAIL,discovery,"t -0.05, BH p 0.992",,no CostConfig,two,-0.0541292632143052,0.9921251679070241,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Sm > +Mh,NO EFFECT,FAIL,discovery,"t 1.29, BH p 0.965",,no CostConfig,two,1.286232407809138,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > -Sl,NO EFFECT,FAIL,discovery,"t 1.03, BH p 0.971",,no CostConfig,two,1.033999625017871,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > -Sm,NO EFFECT,FAIL,discovery,"t 0.12, BH p 0.986",,no CostConfig,two,0.1172187164838438,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > -Ml,NO EFFECT,FAIL,discovery,"t -0.68, BH p 0.971",,no CostConfig,two,-0.6780212324181522,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > -Ll,NO EFFECT,FAIL,discovery,"t -1.15, BH p 0.971",,no CostConfig,two,-1.1500130413510967,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > +Sm,NO EFFECT,FAIL,discovery,"t -0.77, BH p 0.971",,no CostConfig,two,-0.7731658071272359,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > +Sh,NO EFFECT,FAIL,discovery,"t -0.76, BH p 0.971",,no CostConfig,two,-0.7605837741244267,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > +Mm,NO EFFECT,FAIL,discovery,"t 1.03, BH p 0.971",,no CostConfig,two,1.0306205306245064,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t 0.28, BH p 0.971",,no CostConfig,two,0.2790415387175284,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t -2.19, BH p 0.965",,no CostConfig,two,-2.187321843880737,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Mm > -Sl,NO EFFECT,FAIL,discovery,"t 0.60, BH p 0.971",,no CostConfig,two,0.6038318050619566,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ll > -Sl,NO EFFECT,FAIL,discovery,"t 0.47, BH p 0.971",,no CostConfig,two,0.4684529238516364,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ll > -Ml,NO EFFECT,FAIL,discovery,"t 1.57, BH p 0.965",,no CostConfig,two,1.565309236212143,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ll > +Sh,NO EFFECT,FAIL,discovery,"t 0.59, BH p 0.971",,no CostConfig,two,0.5933186742675135,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t 0.22, BH p 0.973",,no CostConfig,two,0.2207019973247667,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.79, BH p 0.971",,no CostConfig,two,-0.7887714105012044,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sm > -Sl,NO EFFECT,FAIL,discovery,"t -1.74, BH p 0.965",,no CostConfig,two,-1.7402046594254983,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sm > -Sm,NO EFFECT,FAIL,discovery,"t 0.20, BH p 0.977",,no CostConfig,two,0.2044823913054375,0.9769957023100325,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sm > -Ml,NO EFFECT,FAIL,discovery,"t 1.54, BH p 0.965",,no CostConfig,two,1.5350526014947097,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sm > +Sm,NO EFFECT,FAIL,discovery,"t -0.91, BH p 0.971",,no CostConfig,two,-0.913674290891552,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sm > +Sh,NO EFFECT,FAIL,discovery,"t 0.40, BH p 0.971",,no CostConfig,two,0.4047430515605486,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sm > +Mh,NO EFFECT,FAIL,discovery,"t -1.64, BH p 0.965",,no CostConfig,two,-1.6428176980394962,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t -0.40, BH p 0.971",,no CostConfig,two,-0.4040020757802509,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sh > -Sm,NO EFFECT,FAIL,discovery,"t -1.01, BH p 0.971",,no CostConfig,two,-1.0121832694171682,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sh > -Ml,NO EFFECT,FAIL,discovery,"t -0.27, BH p 0.971",,no CostConfig,two,-0.2703443370925902,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sh > -Mm,NO EFFECT,FAIL,discovery,"t -0.14, BH p 0.986",,no CostConfig,two,-0.1442681923125751,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sh > -Ll,NO EFFECT,FAIL,discovery,"t 0.87, BH p 0.971",,no CostConfig,two,0.869687552462162,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sh > +Sm,NO EFFECT,FAIL,discovery,"t -0.51, BH p 0.971",,no CostConfig,two,-0.510764296775444,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sh > +Sh,NO EFFECT,FAIL,discovery,"t -0.56, BH p 0.971",,no CostConfig,two,-0.5627486090446417,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Sh > +Mh,NO EFFECT,FAIL,discovery,"t -0.13, BH p 0.986",,no CostConfig,two,-0.1262079596593811,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Mh > -Sl,NO EFFECT,FAIL,discovery,"t 1.06, BH p 0.971",,no CostConfig,two,1.056083753296149,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Mh > -Sm,NO EFFECT,FAIL,discovery,"t 0.22, BH p 0.973",,no CostConfig,two,0.2238763323341618,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t -0.71, BH p 0.971",,no CostConfig,two,-0.7074924595354039,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t 1.50, BH p 0.965",,no CostConfig,two,1.4974815896304166,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Mh > +Sm,NO EFFECT,FAIL,discovery,"t -0.04, BH p 0.994",,no CostConfig,two,-0.0402443866493407,0.994396181799773,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Mh > +Sh,NO EFFECT,FAIL,discovery,"t 0.73, BH p 0.971",,no CostConfig,two,0.7276402836383871,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t -0.69, BH p 0.971",,no CostConfig,two,-0.691764293948204,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Mh > +Lh,NO EFFECT,FAIL,discovery,"t 0.04, BH p 0.994",,no CostConfig,two,0.0406624938695466,0.994396181799773,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Lh > -Sl,NO EFFECT,FAIL,discovery,"t -0.67, BH p 0.971",,no CostConfig,two,-0.6712496965095596,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t -1.21, BH p 0.971",,no CostConfig,two,-1.211516963873894,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Sh > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t -0.52, BH p 0.971",,no CostConfig,two,-0.5230103664498758,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > -Ml > -Ml,NO EFFECT,FAIL,discovery,"t 1.33, BH p 0.965",,no CostConfig,two,1.329605528947831,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > -Ml > -Ll,NO EFFECT,FAIL,discovery,"t -0.61, BH p 0.971",,no CostConfig,two,-0.6077500254290849,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t -0.34, BH p 0.971",,no CostConfig,two,-0.3382055650213182,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t -0.43, BH p 0.971",,no CostConfig,two,-0.4261236302447237,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > -Ll > -Ml,NO EFFECT,FAIL,discovery,"t 0.05, BH p 0.992",,no CostConfig,two,0.0547283997746966,0.9921251679070241,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t -0.75, BH p 0.971",,no CostConfig,two,-0.7540197189792791,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t -0.38, BH p 0.971",,no CostConfig,two,-0.3779350158067187,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -1.33, BH p 0.965",,no CostConfig,two,-1.328952696740715,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t 1.66, BH p 0.965",,no CostConfig,two,1.6616184191276206,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t -0.32, BH p 0.971",,no CostConfig,two,-0.3241953702169898,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t -2.24, BH p 0.965",,no CostConfig,two,-2.2375479125907805,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t 0.54, BH p 0.971",,no CostConfig,two,0.5383363494304072,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t 1.46, BH p 0.965",,no CostConfig,two,1.4645098123617415,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t 0.00, BH p 1",,no CostConfig,two,4.59398965212302e-05,0.9999633452658536,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mm > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t -0.41, BH p 0.971",,no CostConfig,two,-0.4073608908117481,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t -0.31, BH p 0.971",,no CostConfig,two,-0.3142546721822896,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > -Sm,NO EFFECT,FAIL,discovery,"t -0.41, BH p 0.971",,no CostConfig,two,-0.4147514114513579,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > -Ml,NO EFFECT,FAIL,discovery,"t 0.08, BH p 0.991",,no CostConfig,two,0.0785031266079799,0.9913870846310967,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > -Ll,NO EFFECT,FAIL,discovery,"t 1.35, BH p 0.965",,no CostConfig,two,1.35375551459852,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > +Sm,NO EFFECT,FAIL,discovery,"t 1.84, BH p 0.965",,no CostConfig,two,1.840002859140454,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t 0.43, BH p 0.971",,no CostConfig,two,0.4285501333430964,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > +Mm,NO EFFECT,FAIL,discovery,"t -0.99, BH p 0.971",,no CostConfig,two,-0.989647880762868,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > +Mh,NO EFFECT,FAIL,discovery,"t -0.83, BH p 0.971",,no CostConfig,two,-0.8295189043904985,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sl > +Lh,NO EFFECT,FAIL,discovery,"t 1.07, BH p 0.971",,no CostConfig,two,1.0667844595571423,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sm > -Sl,NO EFFECT,FAIL,discovery,"t 0.42, BH p 0.971",,no CostConfig,two,0.4201220265420994,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sm > -Ml,NO EFFECT,FAIL,discovery,"t -0.90, BH p 0.971",,no CostConfig,two,-0.9027424861807842,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sm > +Sh,NO EFFECT,FAIL,discovery,"t 1.32, BH p 0.965",,no CostConfig,two,1.3230508389760096,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Sm > +Mh,NO EFFECT,FAIL,discovery,"t 0.36, BH p 0.971",,no CostConfig,two,0.3582996645798167,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > -Sl,NO EFFECT,FAIL,discovery,"t 0.12, BH p 0.986",,no CostConfig,two,0.1156294491049777,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > -Sm,NO EFFECT,FAIL,discovery,"t 0.49, BH p 0.971",,no CostConfig,two,0.4856586034100639,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > -Ml,NO EFFECT,FAIL,discovery,"t 0.58, BH p 0.971",,no CostConfig,two,0.5795249939831407,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > -Mm,NO EFFECT,FAIL,discovery,"t 0.20, BH p 0.977",,no CostConfig,two,0.1962697006079261,0.9770221712572884,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > -Ll,NO EFFECT,FAIL,discovery,"t -0.14, BH p 0.986",,no CostConfig,two,-0.139849922853798,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > +Sm,NO EFFECT,FAIL,discovery,"t 0.27, BH p 0.971",,no CostConfig,two,0.2706412856755711,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > +Sh,NO EFFECT,FAIL,discovery,"t 1.16, BH p 0.971",,no CostConfig,two,1.1584126219919708,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > +Mm,NO EFFECT,FAIL,discovery,"t -0.34, BH p 0.971",,no CostConfig,two,-0.3410062205370931,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t -0.22, BH p 0.973",,no CostConfig,two,-0.224123151057628,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t -1.13, BH p 0.971",,no CostConfig,two,-1.1251855146933756,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Mm > -Ml,NO EFFECT,FAIL,discovery,"t -1.61, BH p 0.965",,no CostConfig,two,-1.6098891372871416,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Mm > -Ll,NO EFFECT,FAIL,discovery,"t 1.27, BH p 0.971",,no CostConfig,two,1.2700655427149148,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Mm > +Mh,NO EFFECT,FAIL,discovery,"t 0.61, BH p 0.971",,no CostConfig,two,0.6085874010770937,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Mm > +Lh,NO EFFECT,FAIL,discovery,"t -0.33, BH p 0.971",,no CostConfig,two,-0.3334842480411659,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > -Sl,NO EFFECT,FAIL,discovery,"t 1.45, BH p 0.965",,no CostConfig,two,1.450224593912416,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > -Ml,NO EFFECT,FAIL,discovery,"t 0.50, BH p 0.971",,no CostConfig,two,0.496689316877323,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > -Mm,NO EFFECT,FAIL,discovery,"t 0.84, BH p 0.971",,no CostConfig,two,0.8352059590959499,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t -1.97, BH p 0.965",,no CostConfig,two,-1.972477233576907,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > -Lm,NO EFFECT,FAIL,discovery,"t -0.71, BH p 0.971",,no CostConfig,two,-0.7054993909487354,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > +Sh,NO EFFECT,FAIL,discovery,"t 2.39, BH p 0.965",,no CostConfig,two,2.3883866809389938,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > +Mm,NO EFFECT,FAIL,discovery,"t 0.16, BH p 0.986",,no CostConfig,two,0.1605993692926755,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t -0.11, BH p 0.986",,no CostConfig,two,-0.1077462612186742,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > +Lm,NO EFFECT,FAIL,discovery,"t -1.09, BH p 0.971",,no CostConfig,two,-1.0918483736752442,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.45, BH p 0.971",,no CostConfig,two,-0.4500729917119778,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Lm > -Ll,NO EFFECT,FAIL,discovery,"t 0.13, BH p 0.986",,no CostConfig,two,0.1264619506085124,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > -Lm > +Lh,NO EFFECT,FAIL,discovery,"t -1.77, BH p 0.965",,no CostConfig,two,-1.7729064537273462,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sm > -Sl,NO EFFECT,FAIL,discovery,"t -0.48, BH p 0.971",,no CostConfig,two,-0.4829251415304965,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sm > -Ml,NO EFFECT,FAIL,discovery,"t -0.96, BH p 0.971",,no CostConfig,two,-0.961260812881332,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sm > +Sh,NO EFFECT,FAIL,discovery,"t 0.65, BH p 0.971",,no CostConfig,two,0.6492031020447154,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t -0.10, BH p 0.986",,no CostConfig,two,-0.1017269212678299,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sh > -Sm,NO EFFECT,FAIL,discovery,"t 0.27, BH p 0.971",,no CostConfig,two,0.2679865618841796,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sh > -Ml,NO EFFECT,FAIL,discovery,"t -1.31, BH p 0.965",,no CostConfig,two,-1.312838497733819,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sh > -Ll,NO EFFECT,FAIL,discovery,"t 0.41, BH p 0.971",,no CostConfig,two,0.4125795939338711,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sh > +Sm,NO EFFECT,FAIL,discovery,"t -0.17, BH p 0.986",,no CostConfig,two,-0.1680386197783449,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sh > +Sh,NO EFFECT,FAIL,discovery,"t -0.31, BH p 0.971",,no CostConfig,two,-0.305147657072855,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Sh > +Mh,NO EFFECT,FAIL,discovery,"t -1.54, BH p 0.965",,no CostConfig,two,-1.5364549326049677,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mm > -Ml,NO EFFECT,FAIL,discovery,"t -1.84, BH p 0.965",,no CostConfig,two,-1.8433457970995009,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mm > -Ll,NO EFFECT,FAIL,discovery,"t -1.63, BH p 0.965",,no CostConfig,two,-1.6264234304601697,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mm > +Lh,NO EFFECT,FAIL,discovery,"t 0.93, BH p 0.971",,no CostConfig,two,0.9299053639483008,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > -Sl,NO EFFECT,FAIL,discovery,"t 1.68, BH p 0.965",,no CostConfig,two,1.6847725141986272,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > -Sm,NO EFFECT,FAIL,discovery,"t -0.76, BH p 0.971",,no CostConfig,two,-0.7575276142705554,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t -1.33, BH p 0.965",,no CostConfig,two,-1.3320975818497158,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > -Mm,NO EFFECT,FAIL,discovery,"t -1.36, BH p 0.965",,no CostConfig,two,-1.3629144917761953,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t 0.20, BH p 0.977",,no CostConfig,two,0.1988629939749652,0.9770221712572884,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > +Sm,NO EFFECT,FAIL,discovery,"t -0.47, BH p 0.971",,no CostConfig,two,-0.4713931840555763,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > +Sh,NO EFFECT,FAIL,discovery,"t -0.54, BH p 0.971",,no CostConfig,two,-0.5382888866470802,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > +Mm,NO EFFECT,FAIL,discovery,"t -0.64, BH p 0.971",,no CostConfig,two,-0.6419080048881485,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t 1.04, BH p 0.971",,no CostConfig,two,1.038585337364037,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Mh > +Lh,NO EFFECT,FAIL,discovery,"t -0.11, BH p 0.986",,no CostConfig,two,-0.1147770621074896,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lm > -Ll,NO EFFECT,FAIL,discovery,"t 1.42, BH p 0.965",,no CostConfig,two,1.4186599522691503,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lm > +Lh,NO EFFECT,FAIL,discovery,"t 0.00, BH p 1",,no CostConfig,two,0.0017083390979168,0.9999633452658536,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lh > -Sl,NO EFFECT,FAIL,discovery,"t 0.33, BH p 0.971",,no CostConfig,two,0.33262732067895,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t -0.10, BH p 0.986",,no CostConfig,two,-0.0991722654085686,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t 1.49, BH p 0.965",,no CostConfig,two,1.491139904422268,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lh > -Lm,NO EFFECT,FAIL,discovery,"t 0.28, BH p 0.971",,no CostConfig,two,0.2829657987035857,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lh > +Sh,NO EFFECT,FAIL,discovery,"t -1.15, BH p 0.971",,no CostConfig,two,-1.1450031717253584,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lh > +Mh,NO EFFECT,FAIL,discovery,"t 1.15, BH p 0.971",,no CostConfig,two,1.1461292040244484,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Mh > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 0.48, BH p 0.971",,no CostConfig,two,0.4758510650413208,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t 0.65, BH p 0.971",,no CostConfig,two,0.6496010349809883,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > -Ll > -Ml,NO EFFECT,FAIL,discovery,"t 0.38, BH p 0.971",,no CostConfig,two,0.3806274524101771,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t 0.23, BH p 0.973",,no CostConfig,two,0.2345107741528304,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > -Ll > -Lm,NO EFFECT,FAIL,discovery,"t 1.20, BH p 0.971",,no CostConfig,two,1.204494991724714,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > -Ll > +Lm,NO EFFECT,FAIL,discovery,"t 0.19, BH p 0.977",,no CostConfig,two,0.1945787386185913,0.9770221712572884,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.35, BH p 0.971",,no CostConfig,two,-0.3516566107696831,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > -Lm > -Ll,NO EFFECT,FAIL,discovery,"t 0.82, BH p 0.971",,no CostConfig,two,0.8222959195249294,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > +Lm > +Lh,NO EFFECT,FAIL,discovery,"t 0.96, BH p 0.971",,no CostConfig,two,0.9646377682432368,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t -1.24, BH p 0.971",,no CostConfig,two,-1.2443685686275998,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t 0.72, BH p 0.971",,no CostConfig,two,0.7182804422947646,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > +Lh > -Lm,NO EFFECT,FAIL,discovery,"t -0.55, BH p 0.971",,no CostConfig,two,-0.5471344062250951,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > +Lh > +Mh,NO EFFECT,FAIL,discovery,"t 1.74, BH p 0.965",,no CostConfig,two,1.7398884214981374,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lm > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 1.07, BH p 0.971",,no CostConfig,two,1.0712074350286471,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Sl > -Sl,NO EFFECT,FAIL,discovery,"t -0.44, BH p 0.971",,no CostConfig,two,-0.4446528840478745,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Sl > -Ml,NO EFFECT,FAIL,discovery,"t -0.28, BH p 0.971",,no CostConfig,two,-0.2811042644248082,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Sl > -Ll,NO EFFECT,FAIL,discovery,"t -0.62, BH p 0.971",,no CostConfig,two,-0.6232827237861251,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Sl > +Sh,NO EFFECT,FAIL,discovery,"t -0.17, BH p 0.986",,no CostConfig,two,-0.1697829408322766,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Sl > +Mh,NO EFFECT,FAIL,discovery,"t -0.85, BH p 0.971",,no CostConfig,two,-0.8536998019544627,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Sl > +Lh,NO EFFECT,FAIL,discovery,"t -0.68, BH p 0.971",,no CostConfig,two,-0.6772875199043041,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ml > -Sl,NO EFFECT,FAIL,discovery,"t 0.11, BH p 0.986",,no CostConfig,two,0.1120554701093771,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ml > -Ml,NO EFFECT,FAIL,discovery,"t -1.84, BH p 0.965",,no CostConfig,two,-1.842935387044356,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ml > -Mm,NO EFFECT,FAIL,discovery,"t -0.37, BH p 0.971",,no CostConfig,two,-0.3731407838203942,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ml > -Ll,NO EFFECT,FAIL,discovery,"t -2.18, BH p 0.965",,no CostConfig,two,-2.1846236706242186,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ml > +Sh,NO EFFECT,FAIL,discovery,"t 0.84, BH p 0.971",,no CostConfig,two,0.8376551219681161,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ml > +Mm,NO EFFECT,FAIL,discovery,"t -0.26, BH p 0.971",,no CostConfig,two,-0.256161447062512,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ml > +Mh,NO EFFECT,FAIL,discovery,"t -1.10, BH p 0.971",,no CostConfig,two,-1.1024987535715225,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ml > +Lh,NO EFFECT,FAIL,discovery,"t -1.47, BH p 0.965",,no CostConfig,two,-1.472546402549329,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Mm > -Ll,NO EFFECT,FAIL,discovery,"t -0.99, BH p 0.971",,no CostConfig,two,-0.9901175780895688,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Mm > +Mh,NO EFFECT,FAIL,discovery,"t -0.55, BH p 0.971",,no CostConfig,two,-0.554089829956763,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Mm > +Lh,NO EFFECT,FAIL,discovery,"t 0.97, BH p 0.971",,no CostConfig,two,0.9673721870576496,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > -Sl,NO EFFECT,FAIL,discovery,"t 0.10, BH p 0.986",,no CostConfig,two,0.1043142531685467,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > -Sm,NO EFFECT,FAIL,discovery,"t 0.27, BH p 0.971",,no CostConfig,two,0.272975726457119,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > -Ml,NO EFFECT,FAIL,discovery,"t -1.72, BH p 0.965",,no CostConfig,two,-1.7225035845721328,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > -Mm,NO EFFECT,FAIL,discovery,"t 0.36, BH p 0.971",,no CostConfig,two,0.3612023692221929,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t -0.53, BH p 0.971",,no CostConfig,two,-0.5290772699121985,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > -Lm,NO EFFECT,FAIL,discovery,"t 1.63, BH p 0.965",,no CostConfig,two,1.6318271361726908,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > +Sm,NO EFFECT,FAIL,discovery,"t -0.00, BH p 1",,no CostConfig,two,-0.0043498397362262,0.9999633452658536,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > +Sh,NO EFFECT,FAIL,discovery,"t -0.21, BH p 0.974",,no CostConfig,two,-0.2126395160852668,0.9740595423748538,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > +Mm,NO EFFECT,FAIL,discovery,"t -0.34, BH p 0.971",,no CostConfig,two,-0.3442695868296845,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > +Mh,NO EFFECT,FAIL,discovery,"t 0.29, BH p 0.971",,no CostConfig,two,0.2868581987375291,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > +Lm,NO EFFECT,FAIL,discovery,"t 0.39, BH p 0.971",,no CostConfig,two,0.3946323460238779,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.89, BH p 0.971",,no CostConfig,two,-0.8867076723065024,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Lm > -Ml,NO EFFECT,FAIL,discovery,"t 0.72, BH p 0.971",,no CostConfig,two,0.7207600815010756,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Lm > -Ll,NO EFFECT,FAIL,discovery,"t 0.64, BH p 0.971",,no CostConfig,two,0.6352514001144998,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Lm > -Lm,NO EFFECT,FAIL,discovery,"t 1.31, BH p 0.965",,no CostConfig,two,1.3088949143669404,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Lm > +Lh,NO EFFECT,FAIL,discovery,"t -2.47, BH p 0.965",,no CostConfig,two,-2.4743928023926816,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Sh > -Sl,NO EFFECT,FAIL,discovery,"t -1.64, BH p 0.965",,no CostConfig,two,-1.6357840339180016,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Sh > -Ml,NO EFFECT,FAIL,discovery,"t 1.17, BH p 0.971",,no CostConfig,two,1.173260934748897,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Sh > -Ll,NO EFFECT,FAIL,discovery,"t 0.09, BH p 0.988",,no CostConfig,two,0.0915340331041298,0.9877817060033288,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Sh > +Sh,NO EFFECT,FAIL,discovery,"t 0.11, BH p 0.986",,no CostConfig,two,0.1118810662943828,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Sh > +Mh,NO EFFECT,FAIL,discovery,"t 0.28, BH p 0.971",,no CostConfig,two,0.2798036778522372,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mm > -Ml,NO EFFECT,FAIL,discovery,"t -0.02, BH p 0.999",,no CostConfig,two,-0.0187897633579519,0.9985554414890272,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mm > -Ll,NO EFFECT,FAIL,discovery,"t 1.10, BH p 0.971",,no CostConfig,two,1.097637943738347,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mm > +Lh,NO EFFECT,FAIL,discovery,"t 0.57, BH p 0.971",,no CostConfig,two,0.5725638862929453,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mh > -Sl,NO EFFECT,FAIL,discovery,"t -0.50, BH p 0.971",,no CostConfig,two,-0.502298930125776,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mh > -Ml,NO EFFECT,FAIL,discovery,"t -0.25, BH p 0.971",,no CostConfig,two,-0.2496950402896719,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mh > -Mm,NO EFFECT,FAIL,discovery,"t 1.52, BH p 0.965",,no CostConfig,two,1.5150195041635457,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mh > -Ll,NO EFFECT,FAIL,discovery,"t -1.05, BH p 0.971",,no CostConfig,two,-1.0486308343070252,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mh > +Sh,NO EFFECT,FAIL,discovery,"t 1.01, BH p 0.971",,no CostConfig,two,1.0053395045103697,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mh > +Mm,NO EFFECT,FAIL,discovery,"t 0.64, BH p 0.971",,no CostConfig,two,0.6422443813810386,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mh > +Mh,NO EFFECT,FAIL,discovery,"t 1.05, BH p 0.971",,no CostConfig,two,1.0549682212837737,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Mh > +Lh,NO EFFECT,FAIL,discovery,"t 0.90, BH p 0.971",,no CostConfig,two,0.9032116775987687,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lm > -Ll,NO EFFECT,FAIL,discovery,"t -0.85, BH p 0.971",,no CostConfig,two,-0.8503340835527105,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lm > +Mh,NO EFFECT,FAIL,discovery,"t -0.28, BH p 0.971",,no CostConfig,two,-0.283822741652525,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lm > +Lh,NO EFFECT,FAIL,discovery,"t 0.31, BH p 0.971",,no CostConfig,two,0.3101176768487362,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > -Sl,NO EFFECT,FAIL,discovery,"t -1.08, BH p 0.971",,no CostConfig,two,-1.0818287211474908,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > -Ml,NO EFFECT,FAIL,discovery,"t -0.91, BH p 0.971",,no CostConfig,two,-0.909756740107486,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > -Mm,NO EFFECT,FAIL,discovery,"t -0.72, BH p 0.971",,no CostConfig,two,-0.7163328506305893,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t 0.03, BH p 0.997",,no CostConfig,two,0.0333045360913422,0.9970463821757233,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > -Lm,NO EFFECT,FAIL,discovery,"t 0.09, BH p 0.988",,no CostConfig,two,0.0912858822553702,0.9877817060033288,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > +Sh,NO EFFECT,FAIL,discovery,"t 0.06, BH p 0.992",,no CostConfig,two,0.0560548082103992,0.9921251679070241,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > +Mm,NO EFFECT,FAIL,discovery,"t 0.28, BH p 0.971",,no CostConfig,two,0.2780653477941679,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > +Mh,NO EFFECT,FAIL,discovery,"t -0.57, BH p 0.971",,no CostConfig,two,-0.5728428452539029,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > +Lm,NO EFFECT,FAIL,discovery,"t 1.22, BH p 0.971",,no CostConfig,two,1.2232733208922066,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 0.86, BH p 0.971",,no CostConfig,two,0.8595846725757903,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,0 > 0 > 0,NO EFFECT,FAIL,discovery,"t 0.05, BH p 0.993",,no CostConfig,two,0.0482108048471247,0.9929457327035174,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t 1.88, BH p 0.965",,no CostConfig,two,1.877852146049544,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t 0.54, BH p 0.971",,no CostConfig,two,0.5402742477207205,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t -0.46, BH p 0.971",,no CostConfig,two,-0.4600301500475799,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > -Ll > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t -0.22, BH p 0.973",,no CostConfig,two,-0.2165216391106842,0.9727658161648404,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t 1.41, BH p 0.965",,no CostConfig,two,1.4103137133994197,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.01, BH p 0.999",,no CostConfig,two,-0.0105434775094744,0.9994887749728473,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t -1.50, BH p 0.965",,no CostConfig,two,-1.4974381644263348,0.965107247730759,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,-Ll > +Lh > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 0.65, BH p 0.971",,no CostConfig,two,0.6540510590196741,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t -0.45, BH p 0.971",,no CostConfig,two,-0.4487942988653084,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t -0.67, BH p 0.971",,no CostConfig,two,-0.6741948545122731,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t -0.40, BH p 0.971",,no CostConfig,two,-0.402618533494008,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > -Ll > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t -0.29, BH p 0.971",,no CostConfig,two,-0.2894614310138855,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > -Ll > -Ll,NO EFFECT,FAIL,discovery,"t -0.56, BH p 0.971",,no CostConfig,two,-0.5610766193121792,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > -Ll > +Lh,NO EFFECT,FAIL,discovery,"t 0.61, BH p 0.971",,no CostConfig,two,0.606560341514369,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > +Lh > -Ll,NO EFFECT,FAIL,discovery,"t -0.13, BH p 0.986",,no CostConfig,two,-0.1253890369019628,0.986146804888377,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,+Lh > +Lh > +Lh > +Lh,NO EFFECT,FAIL,discovery,"t 1.05, BH p 0.971",,no CostConfig,two,1.0518435473979555,0.9711691335526421,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E008,0 > 0 > 0 > 0,NO EFFECT,FAIL,discovery,"t 0.08, BH p 0.991",,no CostConfig,two,0.0778343650345996,0.9913870846310967,,,n/a (no matched controls),,yes,prereg-2026-12-02-v1
+E009,full-body expansion | LOW activity,NO EFFECT,FAIL,discovery,"t -0.72, BH p 0.587",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,-0.7236524070164237,0.5865989482720255,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,full-body expansion | MID activity,NO EFFECT,FAIL,discovery,"t -2.07, BH p 0.0727",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,-2.072771443644052,0.07274858210141218,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,full-body expansion | HIGH activity,NO EFFECT,FAIL,discovery,"t -2.05, BH p 0.0727",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,-2.053627895032872,0.07274858210141218,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,engulfing body | LOW activity,NO EFFECT,FAIL,discovery,"t -0.53, BH p 0.703",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,-0.5280491019378445,0.7029003014534974,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,engulfing body | MID activity,"OBSERVED, NOT VALIDATED",FAIL,confirmation,|t| 1.95 < 2.0 or t/effect sign mismatch,cost.net2_conf,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,-3.280377231521408,0.0041467348775336,-1.9487210642023896,,FAIL,"OBSERVED, NOT VALIDATED",yes,prereg-2026-12-02-v1
+E009,engulfing body | HIGH activity,NO EFFECT,FAIL,discovery,"t -2.19, BH p 0.0627",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,-2.194125263430905,0.06272534560645288,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,wick rejection | LOW activity,NO EFFECT,FAIL,discovery,"t -1.69, BH p 0.153",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,-1.6855531722437105,0.15313649191383968,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,wick rejection | MID activity,NO EFFECT,FAIL,discovery,"t 0.36, BH p 0.798",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,0.361153457148633,0.7977608145553146,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,wick rejection | HIGH activity,NO EFFECT,FAIL,discovery,"t 1.16, BH p 0.377",,MGC/legacy_study013 (proxy on spot_xau_5m) (assumed),two,1.162761858815308,0.37680944000833877,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,inside bar | LOW activity,REJECTED (sign flipped),FAIL,confirmation,sign flipped or zero,,not required,two,5.1650753429082465,4.444496960404583e-06,-6.999237210827313,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,inside bar | MID activity,REJECTED (sign flipped),FAIL,confirmation,sign flipped or zero,,not required,two,3.930696485292164,0.0004235007084232281,-5.783978560388956,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,inside bar | HIGH activity,NO EFFECT,FAIL,discovery,"t -0.21, BH p 0.87",,not required,two,-0.2130474965619059,0.8702160953238824,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,NR7 | LOW activity,REJECTED (sign flipped),FAIL,confirmation,sign flipped or zero,,not required,two,4.6757503035088765,1.952538663341636e-05,-3.84174542427242,,INCONCLUSIVE,PASSES DISC+CONF (adversarial pending),yes,prereg-2026-12-02-v1
+E009,NR7 | MID activity,REJECTED (sign flipped),FAIL,confirmation,sign flipped or zero,,not required,two,3.180747853102732,0.004896514085033666,-6.638154989204358,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E009,NR7 | HIGH activity,NO EFFECT,FAIL,discovery,"t -2.79, BH p 0.0149",,not required,two,-2.7936956029588584,0.014888429669965427,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+E010,CONF|fp11 log-loss gain,NO GAIN,INVALID,discovery,discovery statistics missing,"disc (out-of-sample model comparison, not a discovery/confirmation test)",not required,one,,,,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E010,CONF|frange_10 squared-error gain,PATH ADDS INFORMATION,INVALID,discovery,discovery statistics missing,"disc (out-of-sample model comparison, not a discovery/confirmation test)",not required,one,,,,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E010,ROB|fp11 log-loss gain,NO GAIN,INVALID,discovery,discovery statistics missing,"disc (out-of-sample model comparison, not a discovery/confirmation test)",not required,one,,,,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+E010,ROB|frange_10 squared-error gain,PATH ADDS INFORMATION,INVALID,discovery,discovery statistics missing,"disc (out-of-sample model comparison, not a discovery/confirmation test)",not required,one,,,,,n/a (no matched controls),,NO,prereg-2026-12-02-v1
+GC volume V2-V6,V2 effort/range top-bottom decile -> frange_10,NO EFFECT,FAIL,discovery,"t 0.11, BH p 0.913",,not required,two,0.1089502935647638,0.9132419155380522,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V2 effort/range top-bottom decile -> fwd_10 (bar dir),NO EFFECT,FAIL,discovery,"t 1.30, BH p 0.389",,no CostConfig,two,1.301090401702058,0.3894295144286184,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V3 high-vol low-range -> frange_10,NO EFFECT,FAIL,discovery,"t -2.18, BH p 0.118",,not required,two,-2.1763516270927785,0.11811591160410122,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V3 high-vol low-range -> fwd_10 (bar dir),NO EFFECT,FAIL,discovery,"t 1.39, BH p 0.389",,no CostConfig,two,1.3903395939760157,0.3894295144286184,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V3 high-vol low-range -> fwd_10 (close location),NO EFFECT,FAIL,discovery,"t 0.98, BH p 0.474",,no CostConfig,two,0.9758897876627288,0.4735655054240763,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V4 low-vol high-range -> frange_10,NO EFFECT,FAIL,discovery,"t 0.66, BH p 0.554",,not required,two,0.6616094918607522,0.5544234794353632,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V4 low-vol high-range -> fwd_10 (bar dir),NO EFFECT,FAIL,discovery,"t 0.85, BH p 0.474",,no CostConfig,two,0.851236625589947,0.4735655054240763,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V4 low-vol high-range -> fwd_10 (close location),NO EFFECT,FAIL,discovery,"t 1.30, BH p 0.389",,no CostConfig,two,1.2967571538888978,0.3894295144286184,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V5 2nd-half volume share top-bottom tercile -> frange_10,PASSES GDISC+GCONF (provisional: seen period),INCONCLUSIVE,adversarial,adversarial not run,,not required,two,7.214062899835592,3.258399046111818e-12,6.462473158591799,,INCONCLUSIVE,PASSES GDISC+GCONF (provisional: seen period),NO,prereg-2026-12-02-v1
+GC volume V2-V6,V5 2nd-half volume share top-bottom tercile -> fwd_10 (bar dir),NO EFFECT,FAIL,discovery,"t -0.90, BH p 0.474",,no CostConfig,two,-0.895521339522157,0.4735655054240763,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1
+GC volume V2-V6,V6 rv_pct at attempt -> P(accepted) (logit slope),PASSES GDISC+GCONF (provisional: seen period),INCONCLUSIVE,adversarial,adversarial not run,,not required,two,16.476956824555554,6.446612963597629e-60,14.444924460333509,,INCONCLUSIVE,PASSES GDISC+GCONF (provisional: seen period),NO,prereg-2026-12-02-v1
+GC volume V2-V6,V6 wick sweep reversal fwd_10: high minus low volume,NO EFFECT,FAIL,discovery,"t -1.04, BH p 0.474",,no CostConfig,two,-1.0397828088010392,0.4735655054240763,,,FAIL,NO EFFECT,yes,prereg-2026-12-02-v1

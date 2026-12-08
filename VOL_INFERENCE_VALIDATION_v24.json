@@ -1,0 +1,260 @@
+{
+  "design_sha256": "917cf800ffa7c0905748d239cef29200e06a229398338dfe69a99c2a0d41b337",
+  "spec_version": "vol-spec-v2.4",
+  "scenarios": {
+    "A": {
+      "label": "5m-like H=10",
+      "procedure": "H10",
+      "block_lengths": [
+        1,
+        2,
+        5
+      ],
+      "governs": "H=5, H=10",
+      "n_datasets": 1000,
+      "n_valid": 1000,
+      "invalid_status": 0,
+      "rejected": 51,
+      "fpr": 0.051,
+      "fpr_ci": [
+        0.038205236774686166,
+        0.06651346159493483
+      ],
+      "coverage": 0.951,
+      "coverage_ci": [
+        0.9357339468598304,
+        0.9635329408279522
+      ],
+      "sd_Ghat_null": 0.06568893250013975,
+      "invalid_bootstrap_replicates": 0,
+      "min_batches": 24,
+      "max_batches": 120,
+      "empty_batches_dropped": 0,
+      "passes": true,
+      "power": {
+        "0.1": 0.2866666666666667,
+        "0.25": 0.95,
+        "0.5": 1.0
+      }
+    },
+    "C": {
+      "label": "H=10, unequal rows + 10 empty sessions",
+      "procedure": "H10",
+      "block_lengths": [
+        1,
+        2,
+        5
+      ],
+      "governs": "H=5, H=10",
+      "n_datasets": 1000,
+      "n_valid": 1000,
+      "invalid_status": 0,
+      "rejected": 37,
+      "fpr": 0.037,
+      "fpr_ci": [
+        0.026182708843737343,
+        0.05064112305992485
+      ],
+      "coverage": 0.965,
+      "coverage_ci": [
+        0.9516576183857783,
+        0.9755024721052413
+      ],
+      "sd_Ghat_null": 0.06856893108495639,
+      "invalid_bootstrap_replicates": 0,
+      "min_batches": 24,
+      "max_batches": 110,
+      "empty_batches_dropped": 10368,
+      "passes": true,
+      "power": {
+        "0.1": 0.22666666666666666,
+        "0.25": 0.9166666666666666,
+        "0.5": 1.0
+      }
+    },
+    "D": {
+      "label": "H=10, 60 sessions",
+      "procedure": "H10",
+      "block_lengths": [
+        1,
+        2,
+        5
+      ],
+      "governs": "H=5, H=10",
+      "n_datasets": 1000,
+      "n_valid": 1000,
+      "invalid_status": 0,
+      "rejected": 29,
+      "fpr": 0.029,
+      "fpr_ci": [
+        0.01950593732438462,
+        0.041384719116401916
+      ],
+      "coverage": 0.971,
+      "coverage_ci": [
+        0.958615280883598,
+        0.9804940626756153
+      ],
+      "sd_Ghat_null": 0.09150107687091444,
+      "invalid_bootstrap_replicates": 0,
+      "min_batches": 12,
+      "max_batches": 60,
+      "empty_batches_dropped": 0,
+      "passes": true,
+      "power": {
+        "0.1": 0.12666666666666668,
+        "0.25": 0.6733333333333333,
+        "0.5": 0.9966666666666667
+      }
+    },
+    "E": {
+      "label": "H=20-like, overlap 20, AR .8",
+      "procedure": "Hge20",
+      "block_lengths": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "governs": "H=20",
+      "n_datasets": 1000,
+      "n_valid": 1000,
+      "invalid_status": 0,
+      "rejected": 36,
+      "fpr": 0.036,
+      "fpr_ci": [
+        0.02533891492983774,
+        0.04949291171801237
+      ],
+      "coverage": 0.965,
+      "coverage_ci": [
+        0.9516576183857783,
+        0.9755024721052413
+      ],
+      "sd_Ghat_null": 0.08394809805720384,
+      "invalid_bootstrap_replicates": 0,
+      "min_batches": 12,
+      "max_batches": 120,
+      "empty_batches_dropped": 0,
+      "passes": true,
+      "power": {
+        "0.1": 0.15333333333333332,
+        "0.25": 0.78,
+        "0.5": 1.0
+      }
+    },
+    "B": {
+      "label": "H=60 heavy overlap, AR .9",
+      "procedure": "Hge20",
+      "block_lengths": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "governs": "H=60",
+      "n_datasets": 1000,
+      "n_valid": 1000,
+      "invalid_status": 0,
+      "rejected": 35,
+      "fpr": 0.035,
+      "fpr_ci": [
+        0.02449752789475872,
+        0.04834238161422171
+      ],
+      "coverage": 0.964,
+      "coverage_ci": [
+        0.9505070882819876,
+        0.9746610850701622
+      ],
+      "sd_Ghat_null": 0.1367128879772071,
+      "invalid_bootstrap_replicates": 0,
+      "min_batches": 12,
+      "max_batches": 120,
+      "empty_batches_dropped": 0,
+      "passes": true,
+      "power": {
+        "0.1": 0.11666666666666667,
+        "0.25": 0.3433333333333333,
+        "0.5": 0.9133333333333333
+      }
+    },
+    "B-C": {
+      "label": "H=60 heavy + unequal rows + 10 empty sessions",
+      "procedure": "Hge20",
+      "block_lengths": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "governs": "H=60",
+      "n_datasets": 1000,
+      "n_valid": 1000,
+      "invalid_status": 0,
+      "rejected": 38,
+      "fpr": 0.038,
+      "fpr_ci": [
+        0.027028815982983942,
+        0.05178710362196412
+      ],
+      "coverage": 0.963,
+      "coverage_ci": [
+        0.9493588769400751,
+        0.9738172911562627
+      ],
+      "sd_Ghat_null": 0.13280604954113495,
+      "invalid_bootstrap_replicates": 0,
+      "min_batches": 12,
+      "max_batches": 110,
+      "empty_batches_dropped": 10392,
+      "passes": true,
+      "power": {
+        "0.1": 0.07333333333333333,
+        "0.25": 0.33666666666666667,
+        "0.5": 0.94
+      }
+    },
+    "B-D": {
+      "label": "H=60 heavy, 60 sessions",
+      "procedure": "Hge20",
+      "block_lengths": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "governs": "H=60",
+      "n_datasets": 1000,
+      "n_valid": 1000,
+      "invalid_status": 0,
+      "rejected": 31,
+      "fpr": 0.031,
+      "fpr_ci": [
+        0.02115817197020863,
+        0.043715085006238906
+      ],
+      "coverage": 0.969,
+      "coverage_ci": [
+        0.9562849149937611,
+        0.9788418280297914
+      ],
+      "sd_Ghat_null": 0.1978260925211069,
+      "invalid_bootstrap_replicates": 0,
+      "min_batches": 6,
+      "max_batches": 60,
+      "empty_batches_dropped": 0,
+      "passes": true,
+      "power": {
+        "0.1": 0.03333333333333333,
+        "0.25": 0.16333333333333333,
+        "0.5": 0.5733333333333334
+      }
+    }
+  },
+  "consequences": {
+    "H=5,H=10": "PASS - primary procedure validated",
+    "H=20": "inferential",
+    "H=60": "inferential"
+  }
+}

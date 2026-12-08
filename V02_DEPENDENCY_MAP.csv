@@ -1,0 +1,18 @@
+source,processed_dataset,feature_version,experiment,script,result_file,verdict_field,depends_on_changed_component
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1 (strict coverage; complete-HTF; Wilder SMA seed; minute-offset paths; events 0.2.0),E000 level placebo (as pre-registered),experiments/e000_levels.py,e000_spot_xau_5m.csv,verdict,"events (censoring), 1H ATR (placebo shift)"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E000b outward placebo,experiments/e000b_levels.py,e000b_spot_xau_5m.csv,verdict,"events (censoring), 1H ATR"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E001 wick by location,experiments/m3_e001_e009_e002.py,e001_spot_xau_5m.csv,verdict,"controls (h1_bias key, activity), ATR seed"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E009 regime families,experiments/m3_e001_e009_e002.py,e009_spot_xau_5m.csv;e009_interaction_spot_xau_5m.csv,verdict;bh_all20,"controls, ATR"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E002 sweep x displacement,experiments/m3_e001_e009_e002.py,e002_spot_xau_5m.csv,t_interaction,"events (censoring), ATR"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E003 speed / path deciles,experiments/m4_experiments.py,e003_spot_xau_5m.csv,verdict,"controls, paths (strict coverage)"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E004 compression,experiments/m4_experiments.py,e004_spot_xau_5m.csv,verdict,controls
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E005 attempt hazard,experiments/m4_experiments.py,e005_spot_xau_5m.csv,verdict,"events, logit (safeguarded), e000b placebo"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E006 acceptance / breaks,experiments/m4_experiments.py,e006_spot_xau_5m.csv,verdict,"events, controls"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E007 retests,experiments/m4_experiments.py,e007_spot_xau_5m.csv,verdict,"events, logit"
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E010 path vs geometry,experiments/m4_experiments.py,e010_spot_xau_5m.csv,verdict,paths (strict coverage)
+lake XAUUSD 1m (HistData),spot_xau_5m,v0.3.1,E008 sequences,experiments/e008_sequences.py,e008_all_spot_xau_5m.csv,bh,"cost label only (reviewed: presentation)"
+"lake XAUUSD/XAGUSD 1m, GC 1m",spot_xau_5m;spot_xau_15m;gc_5m;spot_xag_5m,v0.3.1,M5 adversarial,experiments/m5_adversarial.py,m5_adversarial.txt,text,"events, controls, ATR"
+lake XAUUSD 1m (HistData),independent rebuild (no ci code),independent,Phase-2 R1/R2 reproduction,experiments/p2_reproduce.py,p2_reproduction.txt;p2_r1_sensitivity.csv;p2_r1_forecast.csv,text,"R2 detector adopts gap censoring; agreement check vs v0.2 features"
+"lake XAUUSD 1m, GC 1m",spot_xau_5m;gc_5m,v0.3.1,Cost share by instrument,experiments/p2_costs.py,p2_costs.csv,none,ATR seed
+GC 1m (TradingView export),gc_5m,v0.3.1,Phase-2 GC volume V1-V9,experiments/p2_volume.py,p2_volume_tests.csv;p2_volume_incremental.csv;p2_volume_splits.csv,verdict,"events, controls, logit, paths (vol2 from 1m), ATR"
+GC 1m (TradingView export),gc_5m,v0.3.1,V5/V6 stress tests,experiments/p2_volume_v5_check.py;experiments/p2_volume_v6_check.py,p2_volume_v5_check.txt;p2_volume_v6_check.txt,text,"logit, events"

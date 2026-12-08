@@ -1,0 +1,8 @@
+# Environment used for code v0.2 (2026-12-02): ~/anaconda3/bin/python, Python 3.11.5, macOS (8 GB RAM)
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.4.0
+pyarrow==11.0.0
+pytest==9.0.3
+# statsmodels 0.14.0 is installed but fails to import against scipy 1.17 here; it is NOT used (stats.logit_cluster replaces it)

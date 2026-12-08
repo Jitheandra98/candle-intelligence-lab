@@ -1,0 +1,409 @@
+{
+  "created_utc": "2026-12-02T18:19:07Z",
+  "purpose": "M7A versioned v0.3.3 official-record rebuild (complete records; no new hypotheses; v0.2 data)",
+  "code_version": "v0.3.3",
+  "code_sha256": {
+    "ci/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ci/anatomy.py": "12503bc361058bc6e9d79d9172522f14719fbdbb95afafe4533ff7a5955f39d5",
+    "ci/build.py": "41ac4dea2b707e07bff9b6d589a67ad01de3c9df40a0163c8fbc15ccfd1357db",
+    "ci/calendar.py": "224ccb2b02e84b985ecd742c43203a57751a567010bab89983f5091987896ca6",
+    "ci/context.py": "454dca0770dd0764514699e567bb4e3455e97b596680e4915151733d9d08985d",
+    "ci/controls.py": "7f6ab1167474964366b5f74eda0353e0e8481a8066a1ab4fab13d9502acc7aa7",
+    "ci/costs.py": "e1a3ff3b89508f87ea98826a49be8a7e4f11be7a0eb4f1b19f66a51f0a58f81f",
+    "ci/data.py": "20f2a9ed97dcb1eccf6bdaff1a5533dbe3b1af978343945d0c56e82b44e6b5db",
+    "ci/decide.py": "5bb8f98a5c43d419961a1e5eeebcab1d6993f3e1bf5d52309899eea1bd603a52",
+    "ci/events.py": "b7e8445226d29124e02f84050ee353767d1128a1ffe7291966a296fcc923e0fe",
+    "ci/holdout_guard.py": "af93b3d8c009a7a33a1dcdc634ad390a954f21abbbfbb537e4fa93f0e8863e5d",
+    "ci/interpret.py": "6299c1ce087af0d7dfc0b55a04f1153f372bdfea730be193fbbb04109f5bf2aa",
+    "ci/logit.py": "d8f73f6c9ec299d642b4ebee13c5b626c80edf90c3a777b9e4af2930043f2fc7",
+    "ci/outcomes.py": "91e6c0e79d11669b949e3dec07a8af9231fd2491b93b19407df628d667c60a0e",
+    "ci/paths.py": "16275667e50cb6ec1e93c2dfccd5916bc892498184a52f014bed485d96c5756c",
+    "ci/records.py": "00467da203bcfef877e2ab295387b72c047c5c1dfe5e52415a1b3ecfc799b281",
+    "ci/stats.py": "28352104bf27cdf320ceab0b4614595deeb492184098a4ee3e7d7b441dc9db0a"
+  },
+  "code_changed_vs_v031_manifest": [
+    "ci/controls.py",
+    "ci/data.py",
+    "ci/holdout_guard.py",
+    "ci/records.py",
+    "ci/stats.py"
+  ],
+  "experiment_scripts_sha256": {
+    "e000_levels.py": "427e6747ddc39df61c81f8d474c3f755438b2853e7a149d03292dd9e2b021015",
+    "e000b_levels.py": "bdb5ab09b12ba817607f601895f59aaf97c4e3d5c079095bb15359a61354dfdc",
+    "e008_sequences.py": "df2049f39f6769148b8e4cd26786a6b3308a88e888793e1e3f9ff125b6b63597",
+    "m3_e001_e009_e002.py": "285045af969cc3ab709bf5407bf22ea9954f806b73e693de8a1192f2f6f45f93",
+    "m4_experiments.py": "2dde8d3e80d53779ba311e1a5e62d7c138e411cbb35e959c9a0efe0db3012f70",
+    "m5_adversarial.py": "6579cd620dce6c6e64d4446cc9229abe98d1f6b55a3394321d87ff91792f18ee",
+    "p2_costs.py": "9aafa689d326fde93dba02f2cc303404b7c9ab87ff014ea8db8ad08379ee79a1",
+    "p2_reproduce.py": "20a72e37f0ec9741b6612888bbe60d3790baf6aadc2d98b19b1830fd40aa3377",
+    "p2_volume.py": "149f23c8057ecd79c5260bb0db89bc8833a64197e1ba877d271f792e43186bac",
+    "p2_volume_v5_check.py": "2cafa8be5694941e0ce80b214cda271f72fd931ab7f318ea46ed2ca462b708d8",
+    "p2_volume_v6_check.py": "a545b515464a954298cda32cc0e226d3f57b5bd6fbd09c30395b87a837b6d6ae"
+  },
+  "run_scripts_sha256": {
+    "build_datasets.py": "f676cdf6c93989e4a067c67a68b5c07d5fefc44ce0906abbdce729b64633847f",
+    "calendar_validation.py": "f9eaced4271635c37c32b3ec7b33c984b62be6b28c09abd8c27b8d38818220d4",
+    "compare_v01_v02.py": "8a31fac220863f16b60ea861f4647d0c454b9c9148853f8a72bc020ccadb6345",
+    "control_dependence.py": "e97fa1ec7f01ee8348a1a871d4df65ea3663dc9e5dc206512ed59a488258f81f",
+    "decide_audit.py": "bd2ac45ab9a7fa3039935a9bd2ae8b2fbfd9cfe483b3ba92c5d1299695224a22",
+    "exclusion_stats.py": "5139602bbc798d9b16ba248bda9c95ee058effee8934e951529f81b9dced3b5e",
+    "freeze_manifest.py": "6df110e476d90af0fa95d83afb0b7425af4a5c4ef6bc3dafbb30bcc75e387924",
+    "freeze_v033.py": "04cda1a205343f672c2fe170dc5db769c8768cdbccbb3b08342d0ca9a340b715",
+    "interpret_bar.py": "426143b9bb6d35c7e9ea2ca5cca49c6fde716ec133bcd58558a9ffa6d8deed73",
+    "p0b_audit_measure.py": "c52d14221bcffd6c527677654e012800dec47e482cf5d242899d27ae6c3813bd",
+    "priority0_impact.py": "cbcbcc3619aaaa3ec5638c3731951d752f4c2019cf8d0c359874c47d6b81e794",
+    "rerun_v02.sh": "5c0a93872a8eeeb3af63fbdc0f6b177ce8d8faed1d611b18447cb3d723460d58",
+    "sanity_report.py": "6fdd4e7d4cab12fe77b1730d8d0f1beed5195220811242dd4404bae6c151a4d0",
+    "verify_manifest.py": "19954ee4b212d5189c42fbbd089cf1725e81c12cf09485ebf6ce2bb683882853"
+  },
+  "rule_docs_sha256": {
+    "experiments/M5_CONTROL_RULE.md": "ff82b3192eea2c2e48b506668b36430beb73d0cd361f2ec17b66c1ffb44ce328",
+    "experiments/M7A_ADVERSARIAL_MAP.md": "b11f2eaeb9541f4a046af51c1ddf0f6726f66f858de1b70785dfbdbdd41ac572"
+  },
+  "rules_version": "prereg-2026-12-02-v1",
+  "frozen_checks": [
+    {
+      "kind": "input",
+      "item": "lake XAUUSD 1m",
+      "match": true
+    },
+    {
+      "kind": "input",
+      "item": "lake XAGUSD 1m",
+      "match": true
+    },
+    {
+      "kind": "input",
+      "item": "GC 1m (TradingView export)",
+      "match": true
+    },
+    {
+      "kind": "input",
+      "item": "GC 5m (vendor, parity check only)",
+      "match": true
+    },
+    {
+      "kind": "input",
+      "item": "GC roll table",
+      "match": true
+    },
+    {
+      "kind": "spec",
+      "item": "PREREGISTRATION.md",
+      "match": true
+    },
+    {
+      "kind": "spec",
+      "item": "PREREGISTRATION_P2.md",
+      "match": true
+    },
+    {
+      "kind": "calendar",
+      "item": "GC",
+      "match": true
+    },
+    {
+      "kind": "calendar",
+      "item": "XAUUSD_CFD",
+      "match": true
+    },
+    {
+      "kind": "events_version",
+      "item": "EVENTS_VERSION",
+      "match": true
+    },
+    {
+      "kind": "costs",
+      "item": "SCENARIOS (assumed)",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02/gc_15m",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02/gc_5m",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02/spot_xag_5m",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02/spot_xau_15m",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02/spot_xau_5m",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02_cov080/gc_15m",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02_cov080/gc_5m",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02_cov080/spot_xau_15m",
+      "match": true
+    },
+    {
+      "kind": "processed",
+      "item": "data/processed_v02_cov080/spot_xau_5m",
+      "match": true
+    }
+  ],
+  "mismatches": [],
+  "data_version": "data/processed_v02 (v0.2 strict build)",
+  "events_version": "0.2.0",
+  "processed_sha256": {
+    "data/processed_v02/gc_15m": {
+      "bars.parquet": "d41076f0f97aa55a1544908cf61edc09597804a35df529e3a91ed11216e61aa7",
+      "features.parquet": "9510da7944eb1a82904af354f601c58b1b8d56f1ef35b696bc70b906985250b4",
+      "meta.json": "933edd7b46f6e76a0395a38a57474c0d55143041623990f1482bbb744b470e76",
+      "outcomes.parquet": "fddcbb6225faf21b99e12b593c9d26f5261e16d124c7c5e2091b79120fb33187"
+    },
+    "data/processed_v02/gc_5m": {
+      "bars.parquet": "5e10ce7d9428bd7d2abf5e3ef3beea4bd94ff5807fbade11a60e072b395afca7",
+      "features.parquet": "e05512281779aa2d2321448a0bf22368019581e4ad5ee32547f7016260aa70dc",
+      "meta.json": "4f1b26d617af867f6a4954897c0378c6d40b6bd17673659b7fca6f94aee6cf65",
+      "outcomes.parquet": "a58cdf65f18610402f4b2312a1a364e3e059796d3398f0a321e49b90229dfa6b"
+    },
+    "data/processed_v02/spot_xag_5m": {
+      "bars.parquet": "783023dbd172041444557fa7cdfce4c4f951e59be8caf5adbdad6bb1c3861fa4",
+      "features.parquet": "47a8e919235915d1e1a877d96002a417745c0c13e9b1216d497da2ac56d6cc78",
+      "meta.json": "fe00c98e77d136fa5516b74f06192bb0320959fd7780d253f86699ef0e93169e",
+      "outcomes.parquet": "b3b12f9a0cdb4cb033d605708bed5dc60868c9a0c23be12807e41ab145f21772"
+    },
+    "data/processed_v02/spot_xau_15m": {
+      "bars.parquet": "69edbe3008ebf5737d203871b9f4ad077c4b6e4ccd7478403be73b5021d4bd4c",
+      "features.parquet": "4c6c0522285c6b2896c91e6534af909fd75939bc6af79f47d8c2cc1b32f267d0",
+      "meta.json": "c9f6f4755095b3a254aa7f5cf329bb4ec117bb85840e1a39f8d8caa0a44f09cb",
+      "outcomes.parquet": "22124d6932314b41810cebf56823a24bcd98d6e1e858caf4fce0a017d87155f1"
+    },
+    "data/processed_v02/spot_xau_5m": {
+      "bars.parquet": "81cd6b3097430c6f5e6682eb8d5bf1473647d33701728339c75c1c9456063ead",
+      "features.parquet": "82f9f6533b9b93e1198da11f9a3bdfc42de77c4b8f5a98dc502c220906d07c22",
+      "meta.json": "4af741539b0722f90f773afaff8703e347790e528d25c44f10d2b459974858e9",
+      "outcomes.parquet": "a21bb6c89c49ce747486153057224a3a89baaca7f2b8e7f0906ed76fa482c10c"
+    },
+    "data/processed_v02_cov080/gc_15m": {
+      "bars.parquet": "d149e5a2d20e95de2af021eb724abdad55fbd5623a618e86b6f57fd1893b7239",
+      "features.parquet": "def6fb21e39042c5a531b3fa4b6667a9f064250bcfd52559bd7f233d1fededb7",
+      "meta.json": "a6dcda3af9e8479327458765a1ee37eff20c1dc2b4579579642443fcabf1ba03",
+      "outcomes.parquet": "fddcbb6225faf21b99e12b593c9d26f5261e16d124c7c5e2091b79120fb33187"
+    },
+    "data/processed_v02_cov080/gc_5m": {
+      "bars.parquet": "c99852bfde915529f32e32be94b2e9dcb756afa1b3188bbbe8954c99577479bc",
+      "features.parquet": "d5aa49fc0a0abaa9b3785b020ee3631f44b1eda0bb8cd1625a76c331b747ce69",
+      "meta.json": "c70cf8026ce1572b1f2b7037dd36b8dd2bc1777e677e1499cc8deb166d10ced3",
+      "outcomes.parquet": "a58cdf65f18610402f4b2312a1a364e3e059796d3398f0a321e49b90229dfa6b"
+    },
+    "data/processed_v02_cov080/spot_xau_15m": {
+      "bars.parquet": "57bf50a5937bbc58257bb767a08485fa6ac4af008f5242afd5a72b5f698e272d",
+      "features.parquet": "34f152be73502c255aedfd1f2507ebf9f27563dd878b402399ab5be77fd52b75",
+      "meta.json": "d67c0bbc383601d0773f1e91cfce7414f1fa989975c64a207ebb054b97775d26",
+      "outcomes.parquet": "22124d6932314b41810cebf56823a24bcd98d6e1e858caf4fce0a017d87155f1"
+    },
+    "data/processed_v02_cov080/spot_xau_5m": {
+      "bars.parquet": "625fd8d5e82c2fbecec42c815eca1920bcb18339b90f001f08894aeb3d5519ab",
+      "features.parquet": "f7e82f3f9e580a289362bbf01b540938fe6ad195bd1de81f3bade1c07131bde1",
+      "meta.json": "1ded2d34eaeec0759d09ca34ddd176b9fc02ab0e50bcb6c82daf6afb2629d00f",
+      "outcomes.parquet": "a21bb6c89c49ce747486153057224a3a89baaca7f2b8e7f0906ed76fa482c10c"
+    },
+    "data/processed_v02/events/spot_xau_5m": {
+      "level_attempts.parquet": "19e211d0f519be10797c92f7d0652b25ffd1bfaccaf6ebfee986e39fab1ff20e"
+    },
+    "data/processed_v02/events/spot_xau_15m": {
+      "level_attempts.parquet": "f0029c60856a4fc4346f76ff28886dcdc0f464800880c6d2cbfc0b347b8d611d"
+    },
+    "data/processed_v02/events/gc_5m": {
+      "level_attempts.parquet": "be8f3daecbf2c271199e1456e01c35db387442654c0c642fccd241527ae6a43a"
+    },
+    "data/processed_v02/events/gc_15m": {
+      "level_attempts.parquet": "5ca4f376322868aa2a07ed9a9a84e6456c260598cba0a459e17aaa83d4e0901d"
+    },
+    "data/processed_v02/events/spot_xag_5m": {
+      "level_attempts.parquet": "f252bbd3b7ce37aa67d7c85ae653775e525c991c0f9bd304f60351f8c955e7fb"
+    }
+  },
+  "original_outputs_sha256": {
+    "experiments/results_v02/COMPARISON_v01_v02.md": "d379e42ead2aac3da88af90863ba051ed7d796f7ecc2745e8a8beaf3869441a2",
+    "experiments/results_v02/EXCLUSION_STATS.md": "925237c10eedc823a88cfbc8ddf45cdcbc29d566419682598a7bec94313135fa",
+    "experiments/results_v02/control_dependence_inference_v02.csv": "de505b856101c9a4b5da51f8377017cc052daa4983fa261e2a8ae2ec59d2fe5d",
+    "experiments/results_v02/control_diagnostics_v02.csv": "deaf4fe5822ab2166a11f351e6ec1b062206e95753f5a033aba5b379bb4b6954",
+    "experiments/results_v02/e000_base_rates_spot_xau_5m.csv": "f2553ac33778de594ea71427b4d387615dc4a93d529e2b8b76b9feb86d346fda",
+    "experiments/results_v02/e000_levels_spot_xau_5m_stdout.txt": "b1b8fd53f79457c1cb6bc55b3302e0a164dc4dc9e5a00432bcc47b4414993163",
+    "experiments/results_v02/e000_placebo_attempts_spot_xau_5m.parquet": "40a280596ab57f54cc700746e393b2f5e6a7986219efc5bb6bf6deb0630cdf1f",
+    "experiments/results_v02/e000_spot_xau_5m.csv": "33d655641906bce10ab8a33ddf9b35fc893b0c763b11360ad7f9673b684ed6b9",
+    "experiments/results_v02/e000b_base_rates_spot_xau_5m.csv": "f2553ac33778de594ea71427b4d387615dc4a93d529e2b8b76b9feb86d346fda",
+    "experiments/results_v02/e000b_levels_spot_xau_5m_stdout.txt": "86e9ae5b850635bfe4d1e9d00b04c7f4b4596371013a042d53267899ad5c7438",
+    "experiments/results_v02/e000b_placebo_attempts_spot_xau_5m.parquet": "aaf5af73daf66b458a3b147c863daa2a6492777e9b6987e7a2c2e2e5386958f8",
+    "experiments/results_v02/e000b_spot_xau_5m.csv": "99ee1a80225e1a12244f6de5076e8698133e060f09161e73774e73d30747c233",
+    "experiments/results_v02/e001_spot_xau_5m.csv": "725ea1e2b2070966503afcfdfe4c49687e3f4a0a837d5c779c27669e5ad7a5f9",
+    "experiments/results_v02/e002_spot_xau_5m.csv": "591b9c72389c62072a30aa439a2d54d21b8b8284f5c70cfd2c423e263a9c0c25",
+    "experiments/results_v02/e003_spot_xau_5m.csv": "9f9a07a70747fdd283c9b6815dbbad83ded4981e26126d953671846a39515157",
+    "experiments/results_v02/e004_spot_xau_5m.csv": "69ad601db943e6af085b5c0d6ac0640b4a42b783e28d8d3a9794f5744ad7ffe6",
+    "experiments/results_v02/e005_spot_xau_5m.csv": "c3434b7022b938c69e6d199f5d467f4e7c5ff84fb416b15d4fa6ee3eb2508f89",
+    "experiments/results_v02/e006_spot_xau_5m.csv": "4217f4b1d2614f2a7e16daab5bc8ff4f3aa1a0626eb6b58b85e976d258aa11e4",
+    "experiments/results_v02/e007_spot_xau_5m.csv": "bbc0f20709e37701591896322da2a3a73d0d9cd7c94b85ba29474a3f48ffd3f1",
+    "experiments/results_v02/e008_all_spot_xau_5m.csv": "ad0390533d9cd7107d5f6fa57008eb35377f8cbccd1cb2de11b57a8b27aa36f6",
+    "experiments/results_v02/e008_confirm_spot_xau_5m.csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "experiments/results_v02/e008_sequences_spot_xau_5m_stdout.txt": "ea37f248722db8b6b34b883107e6454986c5cd5f905582cdc004b09bc1ffd4b4",
+    "experiments/results_v02/e008_survivors_spot_xau_5m.csv": "ed353168d769cb441aa61009f17913f5e91a5face1c2c522a1b6410bcff16e00",
+    "experiments/results_v02/e009_interaction_spot_xau_5m.csv": "ca20693c17dffc8ff4c211cc63c32e55a6f59276db56a3ccb76cc35fcdd2330c",
+    "experiments/results_v02/e009_spot_xau_5m.csv": "8826ef5fed890e552d107e4429f3d98519d3bcb6612fc4949ba402355ab35f31",
+    "experiments/results_v02/e010_spot_xau_5m.csv": "c9f95e5dc7f7d72f5f3843c35c6f52581619fadff01a3300f31ee80eaf17f916",
+    "experiments/results_v02/m3_e001_e009_e002_spot_xau_5m_stdout.txt": "5e4e2558ea237957da99b61133197ea6bd14c58a2f6c883b12c8cc33c1952738",
+    "experiments/results_v02/m4_experiments_spot_xau_5m_stdout.txt": "b2a2af9e8927f5c04c7e741643a9855d40a0931fbe93a74120d98e51828e9db8",
+    "experiments/results_v02/m4_report_spot_xau_5m.txt": "f1d0141a61dedefd9209d8dd9396e312e1f532255eed2051bb361bfc7d99d709",
+    "experiments/results_v02/m5_adversarial.txt": "1db55f171de42edd5753efe59d685128bff772ff9d1d5b9da35196b89d0929da",
+    "experiments/results_v02/m5_adversarial_all_stdout.txt": "86763f77858d24a9fb12237c9bc9dad29a03b09ba811e7095f0eb9fce8206de4",
+    "experiments/results_v02/manifest_verification.md": "f9a45cd8b4721e5972a54c79737bdec208d6913ef0cd7cd7d421d2828f2085dc",
+    "experiments/results_v02/p2_costs.csv": "d59bf6e2d6eaf3a6ea5be66ab79e5e6e1c9d65ba6269491bca3dbc63691b328d",
+    "experiments/results_v02/p2_costs_all_stdout.txt": "f6de83837a7f247f00a183fdc5554562e406fe4a150df0f2dd7ceec4d5ef7f97",
+    "experiments/results_v02/p2_r1_forecast.csv": "cbf77e8848bcb860f0448c84554cb89a57d21b363880d799ae60ea0f5dedf811",
+    "experiments/results_v02/p2_r1_sensitivity.csv": "125812774241997e94d52cc7d3f3bfda9573f0d18662b00a4032663e7183d3be",
+    "experiments/results_v02/p2_reproduce_spot_xau_5m_stdout.txt": "a3e4628033c1cd621b47f3241764863e3152fc24d973eb69dd5444e4d44ea2f3",
+    "experiments/results_v02/p2_reproduction.txt": "b0d9c878ddfd9ed0efc32ce4864c1df606a8ccba1d03e2445a8bf6720ceec751",
+    "experiments/results_v02/p2_volume.txt": "7f382666b625f1bc4160f4e24c202c12551f9a00574e7633e5f43e090a35d05f",
+    "experiments/results_v02/p2_volume_gc_5m_stdout.txt": "3c478cdba5b1a6b63dacfbb7bc0f7dd4d52d7082bc53e68ea0e487cb3b49e953",
+    "experiments/results_v02/p2_volume_incremental.csv": "5d31faa24e4a048f46f6cd0ccd9b5dc6cc501b2607f3d52d5587204497d6154c",
+    "experiments/results_v02/p2_volume_splits.csv": "ed6e71732fe7001459cd08e3bbe9b2d168747b885586dfdead383789c7ab76bc",
+    "experiments/results_v02/p2_volume_tests.csv": "4e6db63be488a09eb06728c2bd3bbf9b20823a83af2c6f8d769ebf25960baf7f",
+    "experiments/results_v02/p2_volume_v5_check.txt": "a4b347ce929f14578cefa10e2b74757d4273258b3000f00dad8f79afc505bf9c",
+    "experiments/results_v02/p2_volume_v6_check.txt": "7bb5748cb1ac592568ff7cab613e2889ce33e1d4d0735623711e6519aed5ee0d",
+    "experiments/results_v02_ctrl10/cd_stdout.txt": "1d5bc967836e54d88bff779162e279e9efc29a2663103f502523cca9808a8eae",
+    "experiments/results_v02_ctrl10/control_dependence_inference_v02.csv": "7a78892f9fd2f0edff9dca735721b7a02e9af323c9c1a1213e2e0d724b879638",
+    "experiments/results_v02_ctrl10/control_diagnostics_v02.csv": "22c12401fe2bcd9fdc092ddcf6bcca04f3576ec5b35f993a4c583371b5e70602",
+    "experiments/results_v02_ctrl10/e000b_placebo_attempts_spot_xau_5m.parquet": "aaf5af73daf66b458a3b147c863daa2a6492777e9b6987e7a2c2e2e5386958f8",
+    "experiments/results_v02_ctrl10/e001_spot_xau_5m.csv": "5176139533f07d63cf683071d19942e4b895684119df06a64a574f262fc97253",
+    "experiments/results_v02_ctrl10/e002_spot_xau_5m.csv": "591b9c72389c62072a30aa439a2d54d21b8b8284f5c70cfd2c423e263a9c0c25",
+    "experiments/results_v02_ctrl10/e003_spot_xau_5m.csv": "12303c6b07d746691f481fee005395885754e0382de5a1968995655fa125fe9e",
+    "experiments/results_v02_ctrl10/e004_spot_xau_5m.csv": "56bb0516cd431913fe1937452c9a41603b28784acfb16545ed85ed9603c42959",
+    "experiments/results_v02_ctrl10/e005_spot_xau_5m.csv": "c3434b7022b938c69e6d199f5d467f4e7c5ff84fb416b15d4fa6ee3eb2508f89",
+    "experiments/results_v02_ctrl10/e006_spot_xau_5m.csv": "f3227804dc8eef76a0948c7c308caa25091c38a59b878311336c25175fce3df6",
+    "experiments/results_v02_ctrl10/e007_spot_xau_5m.csv": "bbc0f20709e37701591896322da2a3a73d0d9cd7c94b85ba29474a3f48ffd3f1",
+    "experiments/results_v02_ctrl10/e009_interaction_spot_xau_5m.csv": "a580722e33213ef15471bb0fb61ca86d79a46f437230f903fe671eefec2c82af",
+    "experiments/results_v02_ctrl10/e009_spot_xau_5m.csv": "18bda85df4d0ca4aaa94b240e70809b0731885db61901304e824f397842e3ce3",
+    "experiments/results_v02_ctrl10/e010_spot_xau_5m.csv": "c9f95e5dc7f7d72f5f3843c35c6f52581619fadff01a3300f31ee80eaf17f916",
+    "experiments/results_v02_ctrl10/m3_e001_e009_e002_stdout.txt": "62125ae6ca80f7b72a05ae32a8cc51f640bff6417897fc1e41605cd41d04ef79",
+    "experiments/results_v02_ctrl10/m4_experiments_stdout.txt": "a2f86ed80594712043d8f47c8aa1c7f464609b35793dee20108d9ca9c4cf643a",
+    "experiments/results_v02_ctrl10/m4_report_spot_xau_5m.txt": "1cf0e805db06f816a6814a2c0687ed1a1377c4c4eb62a9d0d118b8d219c841e2",
+    "experiments/results_v02_ctrl10/p2_volume.txt": "e23cc7aa9a9c5ba2b5d03259e75d42493423c74772de622918d2057c7b18370b",
+    "experiments/results_v02_ctrl10/p2_volume_incremental.csv": "5d31faa24e4a048f46f6cd0ccd9b5dc6cc501b2607f3d52d5587204497d6154c",
+    "experiments/results_v02_ctrl10/p2_volume_splits.csv": "d05d70f7751e0a35b2230267daddaae1c1bb0cc99a5b2c1d62e8efd0f3f079fd",
+    "experiments/results_v02_ctrl10/p2_volume_stdout.txt": "b46004f82256440235038bd52df8325fa61ad1f63f0e45d3a26807ec4189a396",
+    "experiments/results_v02_ctrl10/p2_volume_tests.csv": "41b479dc0b8a53f6ba9a249d3f7c5bf8574180fdd185fa3ca49cf8af2d0d1669",
+    "experiments/results_v02_ctrl10/run_log.txt": "3bb38e51225d01aca1dd4dcb2509b4e132eb4f41eba85a0996511c8579184197",
+    "MILESTONE_5_CONTROL_SENSITIVITY_REPORT.md": "b6d553f847e11d3cd675b00f104fb40609ba63fd723e4741c89846c9cdc0c5e9",
+    "MILESTONE_5_DECIDE_AUDIT.md": "1573ff1d9db0ea62aad3dc2f3016e5dbea636954791f2ae8a6dc7fff79e5df26",
+    "MILESTONE_5_DEPENDENCY_AND_HASH_REPORT.md": "ca0002d24afc7a7ca4493f36b4a63becf281b2a1048e13f2abbe26f22f4d9a9d",
+    "MILESTONE_5_RESEARCH_INTEGRITY_REPORT.md": "2c1540c6baf6d5be1b89fd973909eb998ecf28afe4049e22810bb386c1cb66cb",
+    "MILESTONE_5_VERDICT_COMPARISON.csv": "11b77906cc6d6e6851de4d5a30955a3e6b5c1172d296c34b67497e8995c43b71"
+  },
+  "control_rules": {
+    "primary": "exclude event bar + 3 after (pre-registered, A2)",
+    "ctrl10": "sensitivity, M5_CONTROL_RULE.md"
+  },
+  "forward_holdout": "not accessed (ci.holdout_guard active; dev data truncated at 2026-12-03T00:00Z, 0 rows dropped)",
+  "post": {
+    "finished_utc": "2026-12-02T18:27:57Z",
+    "results_v033_sha256": {
+      "experiments/results_v033/control_dependence_default_stdout.txt": "f40ee9190d722a8a339c2a400d85d30a3e88fc03f761ba79a0ef68e08e3647e4",
+      "experiments/results_v033/control_dependence_inference_v02.csv": "de505b856101c9a4b5da51f8377017cc052daa4983fa261e2a8ae2ec59d2fe5d",
+      "experiments/results_v033/control_diagnostics_v02.csv": "3f31b8e85ab3aa8a0df1cb01bf35a941ef54574d9cdf7623ead56afd45423110",
+      "experiments/results_v033/ctrl10/control_dependence_default_stdout.txt": "1d5bc967836e54d88bff779162e279e9efc29a2663103f502523cca9808a8eae",
+      "experiments/results_v033/ctrl10/control_dependence_inference_v02.csv": "7a78892f9fd2f0edff9dca735721b7a02e9af323c9c1a1213e2e0d724b879638",
+      "experiments/results_v033/ctrl10/control_diagnostics_v02.csv": "22c12401fe2bcd9fdc092ddcf6bcca04f3576ec5b35f993a4c583371b5e70602",
+      "experiments/results_v033/ctrl10/e000b_placebo_attempts_spot_xau_5m.parquet": "aaf5af73daf66b458a3b147c863daa2a6492777e9b6987e7a2c2e2e5386958f8",
+      "experiments/results_v033/ctrl10/e001_spot_xau_5m.csv": "5176139533f07d63cf683071d19942e4b895684119df06a64a574f262fc97253",
+      "experiments/results_v033/ctrl10/e002_spot_xau_5m.csv": "591b9c72389c62072a30aa439a2d54d21b8b8284f5c70cfd2c423e263a9c0c25",
+      "experiments/results_v033/ctrl10/e003_spot_xau_5m.csv": "59cccd916250c21d21a1cd86ddbc71bcfb55e68a1d83efe39b776703e9ef6cc3",
+      "experiments/results_v033/ctrl10/e004_spot_xau_5m.csv": "576d4a67fed036e159a7801dbea9c2315b2de492de7e9bfefa022adb4be3ca05",
+      "experiments/results_v033/ctrl10/e005_spot_xau_5m.csv": "4e8ee144b978794521aeffd69ef6e31e40fb4a146966455f9a82716ec7c099dd",
+      "experiments/results_v033/ctrl10/e006_spot_xau_5m.csv": "f3227804dc8eef76a0948c7c308caa25091c38a59b878311336c25175fce3df6",
+      "experiments/results_v033/ctrl10/e007_spot_xau_5m.csv": "bbc0f20709e37701591896322da2a3a73d0d9cd7c94b85ba29474a3f48ffd3f1",
+      "experiments/results_v033/ctrl10/e009_interaction_spot_xau_5m.csv": "a580722e33213ef15471bb0fb61ca86d79a46f437230f903fe671eefec2c82af",
+      "experiments/results_v033/ctrl10/e009_spot_xau_5m.csv": "f59b03b6064b95a4183258f4dbc71dce8ef65c2b292df6ad5086cb478b42ff33",
+      "experiments/results_v033/ctrl10/e010_spot_xau_5m.csv": "c9f95e5dc7f7d72f5f3843c35c6f52581619fadff01a3300f31ee80eaf17f916",
+      "experiments/results_v033/ctrl10/m3_e001_e009_e002_spot_xau_5m_stdout.txt": "62125ae6ca80f7b72a05ae32a8cc51f640bff6417897fc1e41605cd41d04ef79",
+      "experiments/results_v033/ctrl10/m4_experiments_spot_xau_5m_stdout.txt": "d3bbeb544c931b07e14fd6ed04311bbe4efd1a303a7ce317f8f21562626c6214",
+      "experiments/results_v033/ctrl10/m4_report_spot_xau_5m.txt": "b864f0bd1be1a9f40d49cf17869f2e09e6a75ed35150a16c5989abe5029cabea",
+      "experiments/results_v033/ctrl10/p2_volume.txt": "e23cc7aa9a9c5ba2b5d03259e75d42493423c74772de622918d2057c7b18370b",
+      "experiments/results_v033/ctrl10/p2_volume_gc_5m_stdout.txt": "b46004f82256440235038bd52df8325fa61ad1f63f0e45d3a26807ec4189a396",
+      "experiments/results_v033/ctrl10/p2_volume_incremental.csv": "5d31faa24e4a048f46f6cd0ccd9b5dc6cc501b2607f3d52d5587204497d6154c",
+      "experiments/results_v033/ctrl10/p2_volume_splits.csv": "d05d70f7751e0a35b2230267daddaae1c1bb0cc99a5b2c1d62e8efd0f3f079fd",
+      "experiments/results_v033/ctrl10/p2_volume_tests.csv": "41b479dc0b8a53f6ba9a249d3f7c5bf8574180fdd185fa3ca49cf8af2d0d1669",
+      "experiments/results_v033/dual_control_E001.csv": "267616b91cef15cd7ad056e308f1f4d9d00b971be756a50496fac995a07e493d",
+      "experiments/results_v033/dual_control_E003.csv": "d45b1d1c89fab7457647f78d243764ffb19b65b2c2c8881156645fd5d9db04e0",
+      "experiments/results_v033/dual_control_E004.csv": "2d896f3b3bd232fb6778f72045cba2e775f49151bdca58c08feec64a905ec71a",
+      "experiments/results_v033/dual_control_E006.csv": "4b471b7903386b337e73c6af8497a19fb9efa7863d396a72c14057c2e3ebc544",
+      "experiments/results_v033/dual_control_E009.csv": "5bd73b164e231ac59c3d02e50c2686a3b605f0bcdd96b791fcf72d41484193d6",
+      "experiments/results_v033/dual_control_GC_volume_V2-V6.csv": "f2095f3955ec8503b5ff8222304fdfcad6b84cffef79243efa68cd3e90a51b00",
+      "experiments/results_v033/e000_base_rates_spot_xau_5m.csv": "f2553ac33778de594ea71427b4d387615dc4a93d529e2b8b76b9feb86d346fda",
+      "experiments/results_v033/e000_levels_spot_xau_5m_stdout.txt": "525d8cdf6431816bd1a6263939284514dd64faa05ec66948432cc67064ab3daf",
+      "experiments/results_v033/e000_placebo_attempts_spot_xau_5m.parquet": "40a280596ab57f54cc700746e393b2f5e6a7986219efc5bb6bf6deb0630cdf1f",
+      "experiments/results_v033/e000_spot_xau_5m.csv": "4498588682dd2f0d8d2511e7bbf7ab05eca1637d188bad1b7d4d6ea67f348f70",
+      "experiments/results_v033/e000b_base_rates_spot_xau_5m.csv": "f2553ac33778de594ea71427b4d387615dc4a93d529e2b8b76b9feb86d346fda",
+      "experiments/results_v033/e000b_levels_spot_xau_5m_stdout.txt": "d68a1684329c30bcf684259b3acc212e3b6fe700862dfeebb1a82b53c4ae4d27",
+      "experiments/results_v033/e000b_placebo_attempts_spot_xau_5m.parquet": "aaf5af73daf66b458a3b147c863daa2a6492777e9b6987e7a2c2e2e5386958f8",
+      "experiments/results_v033/e000b_spot_xau_5m.csv": "49f3e8e64b76a09e0efb449036781acf9058d07fc5e5bd15f014eda7cbf8f1a3",
+      "experiments/results_v033/e001_spot_xau_5m.csv": "725ea1e2b2070966503afcfdfe4c49687e3f4a0a837d5c779c27669e5ad7a5f9",
+      "experiments/results_v033/e002_spot_xau_5m.csv": "591b9c72389c62072a30aa439a2d54d21b8b8284f5c70cfd2c423e263a9c0c25",
+      "experiments/results_v033/e003_spot_xau_5m.csv": "e7d8042b004d185663d84fbc6b32e383fea1e9645a4d3f9abf774d21a602ad01",
+      "experiments/results_v033/e004_spot_xau_5m.csv": "c907f7e9e4a3d62e3ce8d2e16ee22c23fdd34f0afbc5771e41f73d9edc1a7f95",
+      "experiments/results_v033/e005_spot_xau_5m.csv": "4e8ee144b978794521aeffd69ef6e31e40fb4a146966455f9a82716ec7c099dd",
+      "experiments/results_v033/e006_spot_xau_5m.csv": "4217f4b1d2614f2a7e16daab5bc8ff4f3aa1a0626eb6b58b85e976d258aa11e4",
+      "experiments/results_v033/e007_spot_xau_5m.csv": "bbc0f20709e37701591896322da2a3a73d0d9cd7c94b85ba29474a3f48ffd3f1",
+      "experiments/results_v033/e008_all_spot_xau_5m.csv": "ad0390533d9cd7107d5f6fa57008eb35377f8cbccd1cb2de11b57a8b27aa36f6",
+      "experiments/results_v033/e008_confirm_spot_xau_5m.csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "experiments/results_v033/e008_sequences_spot_xau_5m_stdout.txt": "ea37f248722db8b6b34b883107e6454986c5cd5f905582cdc004b09bc1ffd4b4",
+      "experiments/results_v033/e008_survivors_spot_xau_5m.csv": "ed353168d769cb441aa61009f17913f5e91a5face1c2c522a1b6410bcff16e00",
+      "experiments/results_v033/e009_interaction_spot_xau_5m.csv": "ca20693c17dffc8ff4c211cc63c32e55a6f59276db56a3ccb76cc35fcdd2330c",
+      "experiments/results_v033/e009_spot_xau_5m.csv": "616e6f23d04b8bb66bd426394ffbf87c7182dd6c46855c517cfc2c2c3f793be0",
+      "experiments/results_v033/e010_spot_xau_5m.csv": "c9f95e5dc7f7d72f5f3843c35c6f52581619fadff01a3300f31ee80eaf17f916",
+      "experiments/results_v033/m3_e001_e009_e002_spot_xau_5m_stdout.txt": "5e4e2558ea237957da99b61133197ea6bd14c58a2f6c883b12c8cc33c1952738",
+      "experiments/results_v033/m4_experiments_spot_xau_5m_stdout.txt": "48ca235fe9dd57667faec976b6678811371e7e45fedb3277744d253386759d6a",
+      "experiments/results_v033/m4_report_spot_xau_5m.txt": "acd56edd5f976925751d25a4d1a5003e59ad0eb69bf82477e3b7d60d7b28c16d",
+      "experiments/results_v033/m5_adversarial.txt": "1db55f171de42edd5753efe59d685128bff772ff9d1d5b9da35196b89d0929da",
+      "experiments/results_v033/m5_adversarial_all_stdout.txt": "86763f77858d24a9fb12237c9bc9dad29a03b09ba811e7095f0eb9fce8206de4",
+      "experiments/results_v033/p2_costs.csv": "d59bf6e2d6eaf3a6ea5be66ab79e5e6e1c9d65ba6269491bca3dbc63691b328d",
+      "experiments/results_v033/p2_costs_all_stdout.txt": "f6de83837a7f247f00a183fdc5554562e406fe4a150df0f2dd7ceec4d5ef7f97",
+      "experiments/results_v033/p2_r1_forecast.csv": "cbf77e8848bcb860f0448c84554cb89a57d21b363880d799ae60ea0f5dedf811",
+      "experiments/results_v033/p2_r1_sensitivity.csv": "125812774241997e94d52cc7d3f3bfda9573f0d18662b00a4032663e7183d3be",
+      "experiments/results_v033/p2_reproduce_spot_xau_5m_stdout.txt": "a3e4628033c1cd621b47f3241764863e3152fc24d973eb69dd5444e4d44ea2f3",
+      "experiments/results_v033/p2_reproduction.txt": "b0d9c878ddfd9ed0efc32ce4864c1df606a8ccba1d03e2445a8bf6720ceec751",
+      "experiments/results_v033/p2_volume.txt": "7f382666b625f1bc4160f4e24c202c12551f9a00574e7633e5f43e090a35d05f",
+      "experiments/results_v033/p2_volume_gc_5m_stdout.txt": "3c478cdba5b1a6b63dacfbb7bc0f7dd4d52d7082bc53e68ea0e487cb3b49e953",
+      "experiments/results_v033/p2_volume_incremental.csv": "5d31faa24e4a048f46f6cd0ccd9b5dc6cc501b2607f3d52d5587204497d6154c",
+      "experiments/results_v033/p2_volume_splits.csv": "ed6e71732fe7001459cd08e3bbe9b2d168747b885586dfdead383789c7ab76bc",
+      "experiments/results_v033/p2_volume_tests.csv": "4e6db63be488a09eb06728c2bd3bbf9b20823a83af2c6f8d769ebf25960baf7f",
+      "experiments/results_v033/p2_volume_v5_check.txt": "a4b347ce929f14578cefa10e2b74757d4273258b3000f00dad8f79afc505bf9c",
+      "experiments/results_v033/p2_volume_v6_check.txt": "7bb5748cb1ac592568ff7cab613e2889ce33e1d4d0735623711e6519aed5ee0d",
+      "experiments/results_v033/records_v033.csv": "c685418d91f2febe00e8af5a947438bafad8c877db4002486835853db1484f4d"
+    },
+    "original_outputs_changed": [],
+    "run_and_assembly_scripts_sha256": {
+      "scripts/rerun_v033.sh": "56cf4d08effb74ccbc397ae7bafabee480c15d6d9cbf953ad9ce357fc66313c7",
+      "scripts/assemble_v033.py": "840373b6fe0562856d1153251a28fd0da59d0da3ccbd8e8813f4e605352993fb",
+      "scripts/freeze_v033.py": "04cda1a205343f672c2fe170dc5db769c8768cdbccbb3b08342d0ca9a340b715"
+    },
+    "run_notes": [
+      "rerun_v033.sh and assemble_v033.py were written after the 'pre' freeze (the freeze verifies inputs; these only orchestrate/read).",
+      "ctrl10 m4 failed first (FileNotFoundError: e000b placebo parquet expected in its OUT dir). Fix: copy the control-free seed-0 placebo (sha256 aaf5af73..., identical to v0.2 and to v0.3.3 primary) into ctrl10/ and re-run ctrl10 m4 alone; the copy step is now in rerun_v033.sh.",
+      "All shared numeric/text fields of every v0.3.3 output equal v0.2 / M5 (max abs diff 0.0); differences = added conf_n/rob_n columns and pool counts in control_diagnostics."
+    ]
+  }
+}

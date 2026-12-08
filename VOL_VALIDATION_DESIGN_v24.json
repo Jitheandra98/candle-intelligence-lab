@@ -1,0 +1,159 @@
+{
+  "name": "vol-spec-v2.4 synthetic inference validation (7D-S)",
+  "frozen_utc": "2026-12-03T05:22:05Z",
+  "status": "FROZEN BEFORE RUNNING",
+  "simulator": "tests/test_volspec.py::_sim (population-mean null; AR(1) across sessions; moving-average overlap; session levels)",
+  "n_null": 1000,
+  "n_power": 300,
+  "power_effects": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "bootstrap_reps": 299,
+  "bootstrap_seeds": "volspec.SEED + L (inside paired_inference)",
+  "procedures": {
+    "H10": {
+      "block_lengths": [
+        1,
+        2,
+        5
+      ]
+    },
+    "Hge20": {
+      "block_lengths": [
+        1,
+        2,
+        5,
+        10
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "id": "A",
+      "procedure": "H10",
+      "label": "5m-like H=10",
+      "kw": {
+        "n_sess": 120,
+        "rows": 24,
+        "overlap": 10,
+        "rho": 0.6,
+        "sess_sd": 0.5
+      },
+      "seed_base": 2100000,
+      "governs": "H=5, H=10"
+    },
+    {
+      "id": "C",
+      "procedure": "H10",
+      "label": "H=10, unequal rows + 10 empty sessions",
+      "kw": {
+        "n_sess": 120,
+        "rows": 24,
+        "overlap": 10,
+        "rho": 0.6,
+        "sess_sd": 0.5,
+        "unequal": true,
+        "empty": 10
+      },
+      "seed_base": 2200000,
+      "governs": "H=5, H=10"
+    },
+    {
+      "id": "D",
+      "procedure": "H10",
+      "label": "H=10, 60 sessions",
+      "kw": {
+        "n_sess": 60,
+        "rows": 24,
+        "overlap": 10,
+        "rho": 0.6,
+        "sess_sd": 0.5
+      },
+      "seed_base": 2300000,
+      "governs": "H=5, H=10"
+    },
+    {
+      "id": "E",
+      "procedure": "Hge20",
+      "label": "H=20-like, overlap 20, AR .8",
+      "kw": {
+        "n_sess": 120,
+        "rows": 48,
+        "overlap": 20,
+        "rho": 0.8,
+        "sess_sd": 0.5
+      },
+      "seed_base": 2400000,
+      "governs": "H=20"
+    },
+    {
+      "id": "B",
+      "procedure": "Hge20",
+      "label": "H=60 heavy overlap, AR .9",
+      "kw": {
+        "n_sess": 120,
+        "rows": 48,
+        "overlap": 60,
+        "rho": 0.9,
+        "sess_sd": 0.5
+      },
+      "seed_base": 2500000,
+      "governs": "H=60"
+    },
+    {
+      "id": "B-C",
+      "procedure": "Hge20",
+      "label": "H=60 heavy + unequal rows + 10 empty sessions",
+      "kw": {
+        "n_sess": 120,
+        "rows": 48,
+        "overlap": 60,
+        "rho": 0.9,
+        "sess_sd": 0.5,
+        "unequal": true,
+        "empty": 10
+      },
+      "seed_base": 2600000,
+      "governs": "H=60"
+    },
+    {
+      "id": "B-D",
+      "procedure": "Hge20",
+      "label": "H=60 heavy, 60 sessions",
+      "kw": {
+        "n_sess": 60,
+        "rows": 48,
+        "overlap": 60,
+        "rho": 0.9,
+        "sess_sd": 0.5
+      },
+      "seed_base": 2700000,
+      "governs": "H=60"
+    }
+  ],
+  "tolerance": {
+    "fpr_point_max": 0.064,
+    "coverage_point_min": 0.936,
+    "alpha": 0.05,
+    "note": "unchanged from v2.3 (0.05 + Monte-Carlo error for 1,000 sims); point estimates decide; Clopper-Pearson 95% CIs reported"
+  },
+  "consequence": {
+    "H=5,H=10": "if any of A, C, D fails -> STOP and report (primary procedure)",
+    "H=20": "if E fails -> H=20 descriptive only",
+    "H=60": "if any of B, B-C, B-D fails -> H=60 descriptive only, excluded from inferential claims"
+  },
+  "reported": [
+    "n datasets",
+    "rejected count",
+    "FPR",
+    "Clopper-Pearson 95% CI",
+    "sd of G_hat under null",
+    "coverage of 0 and its CI",
+    "invalid bootstrap replicates (total)",
+    "datasets with INVALID status",
+    "min / max non-empty cluster batches (df+1)",
+    "empty batches dropped (total)"
+  ]
+}
