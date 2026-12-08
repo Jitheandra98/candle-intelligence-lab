@@ -37,8 +37,10 @@ Experiments `E000`–`E010` live in `experiments/`, each run from a spec written
   the period had already been inspected (`DATA_AUDIT.md`).
 
 ## Tests
-`pytest tests` runs the suite: **145 tests pass with the data lake present**. Without the market data, which is not
-included because of its size and vendor licences, 117 pass and the data-dependent ones fail at load time.
+`pytest tests` runs the suite: **145 tests pass with the data lake present**. The market data is not included
+(several GB, vendor licences), so on a fresh clone **122 pass and 23 are reported as skipped** ("market data not
+present"); `tests/conftest.py` only skips for a missing file under `data/`, so any other error still fails.
+GitHub Actions runs this on every push.
 
 ## Stack
 Python 3.11 · pandas · NumPy · SciPy · scikit-learn · PyArrow · pytest

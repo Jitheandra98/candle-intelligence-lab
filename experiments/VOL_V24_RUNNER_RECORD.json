@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-03T05:30:12Z",
+  "frozen_spec": "vol-spec-v2.4",
+  "frozen_files_verified": true,
+  "runner": {
+    "experiments/vol_runner.py": "e1a1071ffe8c18578db048f468677088a063afe983eeedf1a0c6dd1b1fe02f16",
+    "tests/test_vol_runner.py": "bb6bcb599111d7dd2d28a46d0ebd50efcff82c66a98c68c71d63f0b3b5e088a4"
+  },
+  "mode": "diagnostics",
+  "data_root": "data/processed_v02",
+  "data_manifest": "data/metadata/v02_manifest.json (verified in 7A)"
+}

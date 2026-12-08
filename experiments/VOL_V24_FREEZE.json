@@ -1,0 +1,59 @@
+{
+  "spec_version": "vol-spec-v2.4",
+  "status": "FROZEN",
+  "frozen_utc": "2026-12-03T05:28:35Z",
+  "decision": "Reviewer (ChatGPT, Milestone 7D-S review, 2026-12-02): 'Approve freezing vol-spec-v2.4, with execution gates' - based on Claude's report, not an independent audit",
+  "validation_design_sha256": "917cf800ffa7c0905748d239cef29200e06a229398338dfe69a99c2a0d41b337",
+  "validation_report": {
+    "md": "7e6d523c58e3a46aed5d0f62eb8f23b92e33c837994678eb6015267b0abd9916",
+    "json": "d85593a21797b7fcd04da0d3386be8daab0dd6213dd68fb8b64541ea53bc3084"
+  },
+  "tests_at_freeze": "tests/test_volspec.py 56 passed; full suite 184 passed",
+  "sha256": {
+    "experiments/PREREGISTRATION_VOL_FINAL.md": "8c3fc78e24a8b9c4ba6ace281868f2da132959b5dacfd4048cf7e38d9a3eaec8",
+    "VOLATILITY_DATA_AND_LEAKAGE_SPEC.md": "1c85860f4b2f1423b5f08a4da36a4871966a573b22a8a5c75d197eb4f6f23df6",
+    "VOLATILITY_STATISTICAL_ANALYSIS_PLAN.md": "0f7671ef466382e538be0ab1ab40195f168e92947787a6d31a32fa3d64ea7447",
+    "VOLATILITY_PLAN_CHANGELOG.md": "d5f11323c3b0f60325e4cc307b6ce6b984219dee528b706795e560ac13f92c81",
+    "experiments/vol_spec_v2.json": "15547bf280b0dcfef82c63b9aa7f37c0c7ca788b1231606663fc48aa12fd43f0",
+    "src/ci/volspec.py": "ca276754e37337b6964f82e4c07c259f50317199e1e947c33345c807a78a72f4",
+    "src/ci/anatomy.py": "12503bc361058bc6e9d79d9172522f14719fbdbb95afafe4533ff7a5955f39d5",
+    "src/ci/records.py": "00467da203bcfef877e2ab295387b72c047c5c1dfe5e52415a1b3ecfc799b281",
+    "src/ci/holdout_guard.py": "af93b3d8c009a7a33a1dcdc634ad390a954f21abbbfbb537e4fa93f0e8863e5d",
+    "tests/test_volspec.py": "930c1b51cf68f223fff837b8b6f2ffdc101812825fb27045103ba6bb797ceadc",
+    "scripts/write_vol_spec.py": "8835017dd93a5f8f00d2b8b5abf670bdae9a4fff6d2f55f0e00064e6a443fbde",
+    "scripts/vol_v2_manifest.py": "bae0726b1518f4c65cf3e5c50d173a6c731ca873e3fb35fb6a7c04df24be2571",
+    "scripts/vol_inference_validation.py": "e52698a1094eb1429fa4a12a108df2bd8dd2e50a1a078fd6828607c701dd0e46",
+    "VOL_INFERENCE_VALIDATION.md": "d151703451174f35377d78760cc8ea7add5b09690c0c6cf121487106978bcd4d",
+    "VOL_VALIDATION_DESIGN_v24.json": "917cf800ffa7c0905748d239cef29200e06a229398338dfe69a99c2a0d41b337",
+    "VOL_VALIDATION_DESIGN_v24.sha256": "6bcea615ea1ed7050fb9a482cee7c3aa2bf17c37bfee07bf52f7be5abff740b3",
+    "scripts/vol_inference_validation_v24.py": "b2163911e4615bd87c86f671ccd95bb17395fdaf6dce7b085beaa695a7634d3c",
+    "VOL_INFERENCE_VALIDATION_v24.md": "7e6d523c58e3a46aed5d0f62eb8f23b92e33c837994678eb6015267b0abd9916",
+    "VOL_INFERENCE_VALIDATION_v24.json": "d85593a21797b7fcd04da0d3386be8daab0dd6213dd68fb8b64541ea53bc3084"
+  },
+  "post_validation_edits_disclosed": {
+    "files": [
+      "VOLATILITY_STATISTICAL_ANALYSIS_PLAN.md",
+      "VOLATILITY_PLAN_CHANGELOG.md",
+      "experiments/vol_spec_v2.json",
+      "scripts/write_vol_spec.py",
+      "scripts/vol_v2_manifest.py"
+    ],
+    "when": "about 35 s after the v2.4 validation finished, BEFORE the 19-file manifest was built and before the 7D-S report was sent",
+    "nature": "recording validation results only (analysis plan section 7 results table + history; changelog rows 47-50; the 'validation' string in the spec writer / JSON; manifest file list). No rule, formula, threshold, feature or design changed.",
+    "rule_defining_files_unchanged_after_run": [
+      "src/ci/volspec.py",
+      "tests/test_volspec.py",
+      "VOL_VALIDATION_DESIGN_v24.json",
+      "experiments/PREREGISTRATION_VOL_FINAL.md",
+      "VOLATILITY_DATA_AND_LEAKAGE_SPEC.md"
+    ]
+  },
+  "prior_manifests_preserved": [
+    "experiments/VOL_V2_MANIFEST.json (DRAFT_FOR_REVIEW, unchanged)"
+  ],
+  "forbidden_after_freeze": [
+    "formula, feature, target, sample, threshold, inference or decision-rule changes",
+    "using ROB to select or tune anything",
+    "accessing the forward holdout"
+  ]
+}

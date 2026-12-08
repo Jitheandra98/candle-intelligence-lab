@@ -1,0 +1,124 @@
+"""L2 bar anatomy (TAXONOMY_CANDLES.md primitives). Every column is known at the CLOSE of its bar.
+
+Scales never include the bar they normalise:
+- atr_prev = Wilder ATR(14) of the previous bar.
+- seas_r   = median range of the same time slot over the previous 20 trading days (current day excluded).
+- rr_pct   = share of those previous same-slot ranges <= this bar's range.
+"""
+from __future__ import annotations
+
+import numpy as np
+import pandas as pd
+from numpy.lib.stride_tricks import sliding_window_view
+
+SEAS_DAYS = 20
+SEAS_MIN = 10
+
+
+def wilder_atr(h: np.ndarray, l: np.ndarray, c: np.ndarray, n: int = 14) -> np.ndarray:
+    pc = np.r_[np.nan, c[:-1]]
+    tr = np.fmax(h - l, np.fmax(np.abs(h - pc), np.abs(l - pc)))
+    tr[0] = h[0] - l[0]
+    out = pd.Series(tr).ewm(alpha=1.0 / n, adjust=False).mean().to_numpy()
+    out[:n] = np.nan
+    return out
+
+
+def _day_slot_matrix(values: np.ndarray, tday: np.ndarray, slot: np.ndarray):
+    days, di = np.unique(tday, return_inverse=True)
+    nslot = int(slot.max()) + 1
+    M = np.full((len(days), nslot), np.nan)
+    M[di, slot] = values
+    return M, di
+
+
+def seasonal_stats(values: np.ndarray, tday: np.ndarray, slot: np.ndarray, days: int = SEAS_DAYS):
+    """For each bar: median of the same slot over the previous `days` trading days, and the share of those
+    previous values <= the bar's own value. Only strictly earlier days are used."""
+    M, di = _day_slot_matrix(values, tday, slot)
+    nd, ns = M.shape
+    pad = np.vstack([np.full((days, ns), np.nan), M])
+    win = sliding_window_view(pad, days, axis=0)[:nd]          # window k covers days k-days .. k-1
+    cnt = np.sum(np.isfinite(win), axis=2)
+    with np.errstate(all="ignore"):
+        med = np.nanmedian(win, axis=2)
+        le = np.sum(win <= M[:, :, None], axis=2) / np.where(cnt > 0, cnt, np.nan)
+    med[cnt < SEAS_MIN] = np.nan
+    le[cnt < SEAS_MIN] = np.nan
+    return med[di, slot], le[di, slot]
+
+
+def efficiency(c: np.ndarray, n: int) -> np.ndarray:
+    d = np.abs(np.diff(c, prepend=np.nan))
+    path = pd.Series(d).rolling(n, min_periods=n).sum().to_numpy()
+    net = np.abs(c - np.r_[np.full(n, np.nan), c[:-n]])
+    with np.errstate(all="ignore"):
+        return net / path
+
+
+def compute_anatomy(bars: pd.DataFrame) -> pd.DataFrame:
+    o, h, l, c = (bars[k].to_numpy() for k in ("open", "high", "low", "close"))
+    tday, slot = bars["tday"].to_numpy(), bars["slot"].to_numpy()
+    R = h - l
+    B = np.abs(c - o)
+    with np.errstate(all="ignore"):
+        Rn = np.where(R > 0, R, np.nan)
+        f = pd.DataFrame(index=bars.index)
+        f["range"] = R
+        f["flat"] = R <= 0
+        f["dir"] = np.sign(c - o).astype(np.int8)
+        f["br"] = B / Rn
+        f["uw"] = (h - np.maximum(o, c)) / Rn
+        f["lw"] = (np.minimum(o, c) - l) / Rn
+        f["clv"] = (c - l) / Rn
+        atr = wilder_atr(h, l, c)
+        f["atr_prev"] = np.r_[np.nan, atr[:-1]]
+        f["rr_atr"] = R / f["atr_prev"].to_numpy()
+        seas_r, rr_pct = seasonal_stats(R, tday, slot)
+        f["seas_r"] = seas_r
+        f["rr"] = R / seas_r
+        f["rr_pct"] = rr_pct
+        # relation to the previous bar
+        ph, pl, pc, po = (np.r_[np.nan, x[:-1]] for x in (h, l, c, o))
+        f["inside"] = (h <= ph) & (l >= pl)
+        f["outside"] = (h > ph) & (l < pl)
+        f["hh"] = h > ph
+        f["ll"] = l < pl
+        f["dc_atr"] = (c - pc) / f["atr_prev"].to_numpy()
+        f["open_loc_prev"] = (o - pl) / (ph - pl)                # position of the open inside the previous bar
+        f["close_loc_prev"] = (c - pl) / (ph - pl)
+        f["gap_atr"] = (o - pc) / f["atr_prev"].to_numpy()
+        pdir = np.sign(pc - po)
+        f["engulf_body"] = np.where((f["dir"] == 1) & (pdir == -1) & (o <= pc) & (c >= po), 1,
+                                    np.where((f["dir"] == -1) & (pdir == 1) & (o >= pc) & (c <= po), -1, 0)).astype(np.int8)
+        f["engulf_range"] = np.where(f["outside"] & (f["dir"] == 1) & (c > ph), 1,
+                                     np.where(f["outside"] & (f["dir"] == -1) & (c < pl), -1, 0)).astype(np.int8)
+        # sequence state
+        f["er5"] = efficiency(c, 5)
+        f["er10"] = efficiency(c, 10)
+        rs = pd.Series(R)
+        f["nr4"] = (rs == rs.rolling(4, min_periods=4).min()).to_numpy()
+        f["nr7"] = (rs == rs.rolling(7, min_periods=7).min()).to_numpy()
+        f["cr5"] = (rs.rolling(5).mean() / rs.shift(5).rolling(20).mean()).to_numpy()
+        d = f["dir"].to_numpy()
+        grp = np.cumsum(np.r_[True, d[1:] != d[:-1]])
+        f["run_len"] = pd.Series(np.ones(len(d))).groupby(grp).cumsum().to_numpy() * (d != 0)
+        f["rel_activity"] = (rs.rolling(12, min_periods=6).mean() / pd.Series(seas_r).rolling(12, min_periods=6).mean()).to_numpy()
+        # participation (only where real volume exists)
+        v = bars["volume"].to_numpy(dtype=float)
+        if np.isfinite(v).any() and np.nanmax(v) > 0:
+            seas_v, rv_pct = seasonal_stats(v, tday, slot)
+            f["rv"] = v / seas_v
+            f["rv_pct"] = rv_pct
+            f["effort_result"] = f["rv"].to_numpy() / f["rr"].to_numpy()   # high = much volume, little range
+        else:
+            f["rv"] = np.nan
+            f["rv_pct"] = np.nan
+            f["effort_result"] = np.nan
+    # a bar after a gap (weekend, holiday, hole) has no valid "previous bar" relation
+    gap = bars["gap_before"].to_numpy() > 0
+    for col in ("inside", "outside", "hh", "ll"):
+        f.loc[gap, col] = False
+    f.loc[gap, ["dc_atr", "open_loc_prev", "close_loc_prev"]] = np.nan
+    f.loc[gap, ["engulf_body", "engulf_range"]] = 0
+    return f
